@@ -1,6 +1,6 @@
-# FIXVerify
+# FIXReagent
 
-FIXVerify is an independent project for checking FIX session behavior.
+FIXReagent is an independent project for checking FIX session behavior.
 The first suite covers FIX 4.2, 4.3 and 4.4. Certification means a
 reproducible conformance report for a named profile and test suite.
 

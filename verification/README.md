@@ -49,7 +49,7 @@ The module, configuration and runner are identical in
 [FIXTester at b6deb07](https://github.com/breakbadsp/FIXTester/tree/b6deb07d33348d1b5ce25f5f6afaa37d4c58a426/verification/session-recovery)
 and [FIXSim at 7048468](https://github.com/breakbadsp/fixsim/tree/7048468e8ed07129023d8b61f9a616b9aa896e14/verification/session-recovery).
 The Rust session implementations differ. Both projects still run their own
-copies. Decide how to pin a FIXVerify revision before removing either copy.
+copies. Decide how to pin a FIXReagent revision before removing either copy.
 
 - The [Rust recovery tests](https://github.com/breakbadsp/FIXTester/blob/b6deb07d33348d1b5ce25f5f6afaa37d4c58a426/crates/fix-session/tests/session.rs#L842)
   check sequence jumps across reconnects. The [Heartbeat test](https://github.com/breakbadsp/FIXTester/blob/b6deb07d33348d1b5ce25f5f6afaa37d4c58a426/crates/fix-session/tests/session.rs#L567)
