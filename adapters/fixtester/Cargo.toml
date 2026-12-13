@@ -1,0 +1,17 @@
+[package]
+name = "fixreagent-fixtester"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+[workspace]
+
+[dependencies]
+fixreagent = { path = "../.." }
+fixtester-desktop = { path = "../../../fixtester/crates/desktop", default-features = false }
+
+[dev-dependencies]
+fix-codec = { path = "../../../fixtester/crates/fix-codec" }
+fix-session = { path = "../../../fixtester/crates/fix-session" }
+tempfile = "3"
+serde_json = "1"

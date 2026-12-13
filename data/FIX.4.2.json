@@ -1,0 +1,11875 @@
+{
+ "fields": {
+  "1": {
+   "name": "Account",
+   "kind": "STRING",
+   "values": {}
+  },
+  "2": {
+   "name": "AdvId",
+   "kind": "STRING",
+   "values": {}
+  },
+  "3": {
+   "name": "AdvRefID",
+   "kind": "STRING",
+   "values": {}
+  },
+  "4": {
+   "name": "AdvSide",
+   "kind": "CHAR",
+   "values": {
+    "B": "Buy",
+    "S": "Sell",
+    "T": "Trade",
+    "X": "Cross"
+   }
+  },
+  "5": {
+   "name": "AdvTransType",
+   "kind": "STRING",
+   "values": {
+    "C": "Cancel",
+    "N": "New",
+    "R": "Replace"
+   }
+  },
+  "6": {
+   "name": "AvgPx",
+   "kind": "PRICE",
+   "values": {}
+  },
+  "7": {
+   "name": "BeginSeqNo",
+   "kind": "INT",
+   "values": {}
+  },
+  "8": {
+   "name": "BeginString",
+   "kind": "STRING",
+   "values": {}
+  },
+  "9": {
+   "name": "BodyLength",
+   "kind": "INT",
+   "values": {}
+  },
+  "10": {
+   "name": "CheckSum",
+   "kind": "STRING",
+   "values": {}
+  },
+  "11": {
+   "name": "ClOrdID",
+   "kind": "STRING",
+   "values": {}
+  },
+  "12": {
+   "name": "Commission",
+   "kind": "AMT",
+   "values": {}
+  },
+  "13": {
+   "name": "CommType",
+   "kind": "CHAR",
+   "values": {
+    "1": "PerUnit",
+    "2": "Percent",
+    "3": "Absolute"
+   }
+  },
+  "14": {
+   "name": "CumQty",
+   "kind": "QTY",
+   "values": {}
+  },
+  "15": {
+   "name": "Currency",
+   "kind": "CURRENCY",
+   "values": {}
+  },
+  "16": {
+   "name": "EndSeqNo",
+   "kind": "INT",
+   "values": {}
+  },
+  "17": {
+   "name": "ExecID",
+   "kind": "STRING",
+   "values": {}
+  },
+  "18": {
+   "name": "ExecInst",
+   "kind": "MULTIPLEVALUESTRING",
+   "values": {
+    "0": "StayOnOfferSide",
+    "1": "NotHeld",
+    "2": "Work",
+    "3": "GoAlong",
+    "4": "OverTheDay",
+    "5": "Held",
+    "6": "ParticipateDoNotInitiate",
+    "7": "StrictScale",
+    "8": "TryToScale",
+    "9": "StayOnBidSide",
+    "A": "NoCross",
+    "B": "OKToCross",
+    "C": "CallFirst",
+    "D": "PercentOfVolume",
+    "E": "DoNotIncrease",
+    "F": "DoNotReduce",
+    "G": "AllOrNone",
+    "I": "InstitutionsOnly",
+    "L": "LastPeg",
+    "M": "MidPricePeg",
+    "N": "NonNegotiable",
+    "O": "OpeningPeg",
+    "P": "MarketPeg",
+    "R": "PrimaryPeg",
+    "S": "Suspend",
+    "T": "FixedPegToLocalBestBidOrOfferAtTimeOfOrder",
+    "U": "CustomerDisplayInstruction",
+    "V": "Netting",
+    "W": "PegToVWAP"
+   }
+  },
+  "19": {
+   "name": "ExecRefID",
+   "kind": "STRING",
+   "values": {}
+  },
+  "20": {
+   "name": "ExecTransType",
+   "kind": "CHAR",
+   "values": {
+    "0": "New",
+    "1": "Cancel",
+    "2": "Correct",
+    "3": "Status"
+   }
+  },
+  "21": {
+   "name": "HandlInst",
+   "kind": "CHAR",
+   "values": {
+    "1": "AutomatedExecutionNoIntervention",
+    "2": "AutomatedExecutionInterventionOK",
+    "3": "ManualOrder"
+   }
+  },
+  "22": {
+   "name": "IDSource",
+   "kind": "STRING",
+   "values": {
+    "1": "CUSIP",
+    "2": "SEDOL",
+    "3": "QUIK",
+    "4": "ISINNumber",
+    "5": "RICCode",
+    "6": "ISOCurrencyCode",
+    "7": "ISOCountryCode",
+    "8": "ExchangeSymbol",
+    "9": "ConsolidatedTapeAssociation"
+   }
+  },
+  "23": {
+   "name": "IOIid",
+   "kind": "STRING",
+   "values": {}
+  },
+  "24": {
+   "name": "IOIOthSvc",
+   "kind": "CHAR",
+   "values": {}
+  },
+  "25": {
+   "name": "IOIQltyInd",
+   "kind": "CHAR",
+   "values": {
+    "H": "High",
+    "L": "Low",
+    "M": "Medium"
+   }
+  },
+  "26": {
+   "name": "IOIRefID",
+   "kind": "STRING",
+   "values": {}
+  },
+  "27": {
+   "name": "IOIShares",
+   "kind": "STRING",
+   "values": {
+    "L": "Large",
+    "M": "Medium",
+    "S": "Small"
+   }
+  },
+  "28": {
+   "name": "IOITransType",
+   "kind": "CHAR",
+   "values": {
+    "C": "Cancel",
+    "N": "New",
+    "R": "Replace"
+   }
+  },
+  "29": {
+   "name": "LastCapacity",
+   "kind": "CHAR",
+   "values": {
+    "1": "Agent",
+    "2": "CrossAsAgent",
+    "3": "CrossAsPrincipal",
+    "4": "Principal"
+   }
+  },
+  "30": {
+   "name": "LastMkt",
+   "kind": "EXCHANGE",
+   "values": {}
+  },
+  "31": {
+   "name": "LastPx",
+   "kind": "PRICE",
+   "values": {}
+  },
+  "32": {
+   "name": "LastShares",
+   "kind": "QTY",
+   "values": {}
+  },
+  "33": {
+   "name": "LinesOfText",
+   "kind": "INT",
+   "values": {}
+  },
+  "34": {
+   "name": "MsgSeqNum",
+   "kind": "INT",
+   "values": {}
+  },
+  "35": {
+   "name": "MsgType",
+   "kind": "STRING",
+   "values": {
+    "0": "Heartbeat",
+    "1": "TestRequest",
+    "2": "ResendRequest",
+    "3": "Reject",
+    "4": "SequenceReset",
+    "5": "Logout",
+    "6": "IOI",
+    "7": "Advertisement",
+    "8": "ExecutionReport",
+    "9": "OrderCancelReject",
+    "A": "Logon",
+    "B": "News",
+    "C": "Email",
+    "D": "NewOrderSingle",
+    "E": "NewOrderList",
+    "F": "OrderCancelRequest",
+    "G": "OrderCancelReplaceRequest",
+    "H": "OrderStatusRequest",
+    "J": "AllocationInstruction",
+    "K": "ListCancelRequest",
+    "L": "ListExecute",
+    "M": "ListStatusRequest",
+    "N": "ListStatus",
+    "P": "AllocationInstructionAck",
+    "Q": "DontKnowTrade",
+    "R": "QuoteRequest",
+    "S": "Quote",
+    "T": "SettlementInstructions",
+    "V": "MarketDataRequest",
+    "W": "MarketDataSnapshotFullRefresh",
+    "X": "MarketDataIncrementalRefresh",
+    "Y": "MarketDataRequestReject",
+    "Z": "QuoteCancel",
+    "a": "QuoteStatusRequest",
+    "b": "MassQuoteAcknowledgement",
+    "c": "SecurityDefinitionRequest",
+    "d": "SecurityDefinition",
+    "e": "SecurityStatusRequest",
+    "f": "SecurityStatus",
+    "g": "TradingSessionStatusRequest",
+    "h": "TradingSessionStatus",
+    "i": "MassQuote",
+    "j": "BusinessMessageReject",
+    "k": "BidRequest",
+    "l": "BidResponse",
+    "m": "ListStrikePrice"
+   }
+  },
+  "36": {
+   "name": "NewSeqNo",
+   "kind": "INT",
+   "values": {}
+  },
+  "37": {
+   "name": "OrderID",
+   "kind": "STRING",
+   "values": {}
+  },
+  "38": {
+   "name": "OrderQty",
+   "kind": "QTY",
+   "values": {}
+  },
+  "39": {
+   "name": "OrdStatus",
+   "kind": "CHAR",
+   "values": {
+    "0": "New",
+    "1": "PartiallyFilled",
+    "2": "Filled",
+    "3": "DoneForDay",
+    "4": "Canceled",
+    "5": "Replaced",
+    "6": "PendingCancel",
+    "7": "Stopped",
+    "8": "Rejected",
+    "9": "Suspended",
+    "A": "PendingNew",
+    "B": "Calculated",
+    "C": "Expired",
+    "D": "AcceptedForBidding",
+    "E": "PendingReplace"
+   }
+  },
+  "40": {
+   "name": "OrdType",
+   "kind": "CHAR",
+   "values": {
+    "1": "Market",
+    "2": "Limit",
+    "3": "Stop",
+    "4": "StopLimit",
+    "5": "MarketOnClose",
+    "6": "WithOrWithout",
+    "7": "LimitOrBetter",
+    "8": "LimitWithOrWithout",
+    "9": "OnBasis",
+    "A": "OnClose",
+    "B": "LimitOnClose",
+    "C": "ForexMarket",
+    "D": "PreviouslyQuoted",
+    "E": "PreviouslyIndicated",
+    "F": "ForexLimit",
+    "G": "ForexSwap",
+    "H": "ForexPreviouslyQuoted",
+    "I": "Funari",
+    "P": "Pegged"
+   }
+  },
+  "41": {
+   "name": "OrigClOrdID",
+   "kind": "STRING",
+   "values": {}
+  },
+  "42": {
+   "name": "OrigTime",
+   "kind": "UTCTIMESTAMP",
+   "values": {}
+  },
+  "43": {
+   "name": "PossDupFlag",
+   "kind": "BOOLEAN",
+   "values": {
+    "N": "OriginalTransmission",
+    "Y": "PossibleDuplicate"
+   }
+  },
+  "44": {
+   "name": "Price",
+   "kind": "PRICE",
+   "values": {}
+  },
+  "45": {
+   "name": "RefSeqNum",
+   "kind": "INT",
+   "values": {}
+  },
+  "46": {
+   "name": "RelatdSym",
+   "kind": "STRING",
+   "values": {}
+  },
+  "47": {
+   "name": "Rule80A",
+   "kind": "CHAR",
+   "values": {
+    "A": "AgencySingleOrder",
+    "B": "ShortExemptTransactionAType",
+    "C": "ProprietaryNonAlgo",
+    "D": "ProgramOrderMember",
+    "E": "ShortExemptTransactionForPrincipal",
+    "F": "ShortExemptTransactionWType",
+    "H": "ShortExemptTransactionIType",
+    "I": "IndividualInvestor",
+    "J": "ProprietaryAlgo",
+    "K": "AgencyAlgo",
+    "L": "ShortExemptTransactionMemberAffliated",
+    "M": "ProgramOrderOtherMember",
+    "N": "AgentForOtherMember",
+    "O": "ProprietaryTransactionAffiliated",
+    "P": "Principal",
+    "R": "TransactionNonMember",
+    "S": "SpecialistTrades",
+    "T": "TransactionUnaffiliatedMember",
+    "U": "AgencyIndexArb",
+    "W": "AllOtherOrdersAsAgentForOtherMember",
+    "X": "ShortExemptTransactionMemberNotAffliated",
+    "Y": "AgencyNonAlgo",
+    "Z": "ShortExemptTransactionNonMember"
+   }
+  },
+  "48": {
+   "name": "SecurityID",
+   "kind": "STRING",
+   "values": {}
+  },
+  "49": {
+   "name": "SenderCompID",
+   "kind": "STRING",
+   "values": {}
+  },
+  "50": {
+   "name": "SenderSubID",
+   "kind": "STRING",
+   "values": {}
+  },
+  "51": {
+   "name": "SendingDate",
+   "kind": "LOCALMKTDATE",
+   "values": {}
+  },
+  "52": {
+   "name": "SendingTime",
+   "kind": "UTCTIMESTAMP",
+   "values": {}
+  },
+  "53": {
+   "name": "Shares",
+   "kind": "QTY",
+   "values": {}
+  },
+  "54": {
+   "name": "Side",
+   "kind": "CHAR",
+   "values": {
+    "1": "Buy",
+    "2": "Sell",
+    "3": "BuyMinus",
+    "4": "SellPlus",
+    "5": "SellShort",
+    "6": "SellShortExempt",
+    "7": "Undisclosed",
+    "8": "Cross",
+    "9": "CrossShort"
+   }
+  },
+  "55": {
+   "name": "Symbol",
+   "kind": "STRING",
+   "values": {}
+  },
+  "56": {
+   "name": "TargetCompID",
+   "kind": "STRING",
+   "values": {}
+  },
+  "57": {
+   "name": "TargetSubID",
+   "kind": "STRING",
+   "values": {}
+  },
+  "58": {
+   "name": "Text",
+   "kind": "STRING",
+   "values": {}
+  },
+  "59": {
+   "name": "TimeInForce",
+   "kind": "CHAR",
+   "values": {
+    "0": "Day",
+    "1": "GoodTillCancel",
+    "2": "AtTheOpening",
+    "3": "ImmediateOrCancel",
+    "4": "FillOrKill",
+    "5": "GoodTillCrossing",
+    "6": "GoodTillDate"
+   }
+  },
+  "60": {
+   "name": "TransactTime",
+   "kind": "UTCTIMESTAMP",
+   "values": {}
+  },
+  "61": {
+   "name": "Urgency",
+   "kind": "CHAR",
+   "values": {
+    "0": "Normal",
+    "1": "Flash",
+    "2": "Background"
+   }
+  },
+  "62": {
+   "name": "ValidUntilTime",
+   "kind": "UTCTIMESTAMP",
+   "values": {}
+  },
+  "63": {
+   "name": "SettlmntTyp",
+   "kind": "CHAR",
+   "values": {
+    "0": "Regular",
+    "1": "Cash",
+    "2": "NextDay",
+    "3": "TPlus2",
+    "4": "TPlus3",
+    "5": "TPlus4",
+    "6": "Future",
+    "7": "WhenAndIfIssued",
+    "8": "SellersOption",
+    "9": "TPlus5"
+   }
+  },
+  "64": {
+   "name": "FutSettDate",
+   "kind": "LOCALMKTDATE",
+   "values": {}
+  },
+  "65": {
+   "name": "SymbolSfx",
+   "kind": "STRING",
+   "values": {}
+  },
+  "66": {
+   "name": "ListID",
+   "kind": "STRING",
+   "values": {}
+  },
+  "67": {
+   "name": "ListSeqNo",
+   "kind": "INT",
+   "values": {}
+  },
+  "68": {
+   "name": "TotNoOrders",
+   "kind": "INT",
+   "values": {}
+  },
+  "69": {
+   "name": "ListExecInst",
+   "kind": "STRING",
+   "values": {}
+  },
+  "70": {
+   "name": "AllocID",
+   "kind": "STRING",
+   "values": {}
+  },
+  "71": {
+   "name": "AllocTransType",
+   "kind": "CHAR",
+   "values": {
+    "0": "New",
+    "1": "Replace",
+    "2": "Cancel",
+    "3": "Preliminary",
+    "4": "Calculated",
+    "5": "CalculatedWithoutPreliminary"
+   }
+  },
+  "72": {
+   "name": "RefAllocID",
+   "kind": "STRING",
+   "values": {}
+  },
+  "73": {
+   "name": "NoOrders",
+   "kind": "INT",
+   "values": {}
+  },
+  "74": {
+   "name": "AvgPrxPrecision",
+   "kind": "INT",
+   "values": {}
+  },
+  "75": {
+   "name": "TradeDate",
+   "kind": "LOCALMKTDATE",
+   "values": {}
+  },
+  "76": {
+   "name": "ExecBroker",
+   "kind": "STRING",
+   "values": {}
+  },
+  "77": {
+   "name": "OpenClose",
+   "kind": "CHAR",
+   "values": {
+    "C": "Close",
+    "O": "Open"
+   }
+  },
+  "78": {
+   "name": "NoAllocs",
+   "kind": "INT",
+   "values": {}
+  },
+  "79": {
+   "name": "AllocAccount",
+   "kind": "STRING",
+   "values": {}
+  },
+  "80": {
+   "name": "AllocShares",
+   "kind": "QTY",
+   "values": {}
+  },
+  "81": {
+   "name": "ProcessCode",
+   "kind": "CHAR",
+   "values": {
+    "0": "Regular",
+    "1": "SoftDollar",
+    "2": "StepIn",
+    "3": "StepOut",
+    "4": "SoftDollarStepIn",
+    "5": "SoftDollarStepOut",
+    "6": "PlanSponsor"
+   }
+  },
+  "82": {
+   "name": "NoRpts",
+   "kind": "INT",
+   "values": {}
+  },
+  "83": {
+   "name": "RptSeq",
+   "kind": "INT",
+   "values": {}
+  },
+  "84": {
+   "name": "CxlQty",
+   "kind": "QTY",
+   "values": {}
+  },
+  "85": {
+   "name": "NoDlvyInst",
+   "kind": "INT",
+   "values": {}
+  },
+  "86": {
+   "name": "DlvyInst",
+   "kind": "STRING",
+   "values": {}
+  },
+  "87": {
+   "name": "AllocStatus",
+   "kind": "INT",
+   "values": {
+    "0": "Accepted",
+    "1": "BlockLevelReject",
+    "2": "AccountLevelReject",
+    "3": "Received"
+   }
+  },
+  "88": {
+   "name": "AllocRejCode",
+   "kind": "INT",
+   "values": {
+    "0": "UnknownAccount",
+    "1": "IncorrectQuantity",
+    "2": "IncorrectAveragegPrice",
+    "3": "UnknownExecutingBrokerMnemonic",
+    "4": "CommissionDifference",
+    "5": "UnknownOrderID",
+    "6": "UnknownListID",
+    "7": "OtherSeeText"
+   }
+  },
+  "89": {
+   "name": "Signature",
+   "kind": "DATA",
+   "values": {}
+  },
+  "90": {
+   "name": "SecureDataLen",
+   "kind": "LENGTH",
+   "values": {}
+  },
+  "91": {
+   "name": "SecureData",
+   "kind": "DATA",
+   "values": {}
+  },
+  "92": {
+   "name": "BrokerOfCredit",
+   "kind": "STRING",
+   "values": {}
+  },
+  "93": {
+   "name": "SignatureLength",
+   "kind": "LENGTH",
+   "values": {}
+  },
+  "94": {
+   "name": "EmailType",
+   "kind": "CHAR",
+   "values": {
+    "0": "New",
+    "1": "Reply",
+    "2": "AdminReply"
+   }
+  },
+  "95": {
+   "name": "RawDataLength",
+   "kind": "LENGTH",
+   "values": {}
+  },
+  "96": {
+   "name": "RawData",
+   "kind": "DATA",
+   "values": {}
+  },
+  "97": {
+   "name": "PossResend",
+   "kind": "BOOLEAN",
+   "values": {
+    "N": "OriginalTransmission",
+    "Y": "PossibleResend"
+   }
+  },
+  "98": {
+   "name": "EncryptMethod",
+   "kind": "INT",
+   "values": {
+    "0": "None",
+    "1": "PKCS",
+    "2": "DES",
+    "3": "PKCSDES",
+    "4": "PGPDES",
+    "5": "PGPDESMD5",
+    "6": "PEM"
+   }
+  },
+  "99": {
+   "name": "StopPx",
+   "kind": "PRICE",
+   "values": {}
+  },
+  "100": {
+   "name": "ExDestination",
+   "kind": "EXCHANGE",
+   "values": {}
+  },
+  "102": {
+   "name": "CxlRejReason",
+   "kind": "INT",
+   "values": {
+    "0": "TooLateToCancel",
+    "1": "UnknownOrder",
+    "2": "BrokerCredit",
+    "3": "OrderAlreadyInPendingStatus"
+   }
+  },
+  "103": {
+   "name": "OrdRejReason",
+   "kind": "INT",
+   "values": {
+    "0": "BrokerCredit",
+    "1": "UnknownSymbol",
+    "2": "ExchangeClosed",
+    "3": "OrderExceedsLimit",
+    "4": "TooLateToEnter",
+    "5": "UnknownOrder",
+    "6": "DuplicateOrder",
+    "7": "DuplicateOfAVerballyCommunicatedOrder",
+    "8": "StaleOrder"
+   }
+  },
+  "104": {
+   "name": "IOIQualifier",
+   "kind": "CHAR",
+   "values": {
+    "A": "AllOrNone",
+    "C": "AtTheClose",
+    "I": "InTouchWith",
+    "L": "Limit",
+    "M": "MoreBehind",
+    "O": "AtTheOpen",
+    "P": "TakingAPosition",
+    "Q": "AtTheMarket",
+    "R": "ReadyToTrade",
+    "S": "PortfolioShown",
+    "T": "ThroughTheDay",
+    "V": "Versus",
+    "W": "Indication",
+    "X": "CrossingOpportunity",
+    "Y": "AtTheMidpoint",
+    "Z": "PreOpen"
+   }
+  },
+  "105": {
+   "name": "WaveNo",
+   "kind": "STRING",
+   "values": {}
+  },
+  "106": {
+   "name": "Issuer",
+   "kind": "STRING",
+   "values": {}
+  },
+  "107": {
+   "name": "SecurityDesc",
+   "kind": "STRING",
+   "values": {}
+  },
+  "108": {
+   "name": "HeartBtInt",
+   "kind": "INT",
+   "values": {}
+  },
+  "109": {
+   "name": "ClientID",
+   "kind": "STRING",
+   "values": {}
+  },
+  "110": {
+   "name": "MinQty",
+   "kind": "QTY",
+   "values": {}
+  },
+  "111": {
+   "name": "MaxFloor",
+   "kind": "QTY",
+   "values": {}
+  },
+  "112": {
+   "name": "TestReqID",
+   "kind": "STRING",
+   "values": {}
+  },
+  "113": {
+   "name": "ReportToExch",
+   "kind": "BOOLEAN",
+   "values": {
+    "N": "SenderReports",
+    "Y": "ReceiverReports"
+   }
+  },
+  "114": {
+   "name": "LocateReqd",
+   "kind": "BOOLEAN",
+   "values": {
+    "N": "No",
+    "Y": "Yes"
+   }
+  },
+  "115": {
+   "name": "OnBehalfOfCompID",
+   "kind": "STRING",
+   "values": {}
+  },
+  "116": {
+   "name": "OnBehalfOfSubID",
+   "kind": "STRING",
+   "values": {}
+  },
+  "117": {
+   "name": "QuoteID",
+   "kind": "STRING",
+   "values": {}
+  },
+  "118": {
+   "name": "NetMoney",
+   "kind": "AMT",
+   "values": {}
+  },
+  "119": {
+   "name": "SettlCurrAmt",
+   "kind": "AMT",
+   "values": {}
+  },
+  "120": {
+   "name": "SettlCurrency",
+   "kind": "CURRENCY",
+   "values": {}
+  },
+  "121": {
+   "name": "ForexReq",
+   "kind": "BOOLEAN",
+   "values": {
+    "N": "DoNotExecuteForexAfterSecurityTrade",
+    "Y": "ExecuteForexAfterSecurityTrade"
+   }
+  },
+  "122": {
+   "name": "OrigSendingTime",
+   "kind": "UTCTIMESTAMP",
+   "values": {}
+  },
+  "123": {
+   "name": "GapFillFlag",
+   "kind": "BOOLEAN",
+   "values": {
+    "N": "SequenceReset",
+    "Y": "GapFillMessage"
+   }
+  },
+  "124": {
+   "name": "NoExecs",
+   "kind": "INT",
+   "values": {}
+  },
+  "125": {
+   "name": "CxlType",
+   "kind": "CHAR",
+   "values": {}
+  },
+  "126": {
+   "name": "ExpireTime",
+   "kind": "UTCTIMESTAMP",
+   "values": {}
+  },
+  "127": {
+   "name": "DKReason",
+   "kind": "CHAR",
+   "values": {
+    "A": "UnknownSymbol",
+    "B": "WrongSide",
+    "C": "QuantityExceedsOrder",
+    "D": "NoMatchingOrder",
+    "E": "PriceExceedsLimit",
+    "Z": "Other"
+   }
+  },
+  "128": {
+   "name": "DeliverToCompID",
+   "kind": "STRING",
+   "values": {}
+  },
+  "129": {
+   "name": "DeliverToSubID",
+   "kind": "STRING",
+   "values": {}
+  },
+  "130": {
+   "name": "IOINaturalFlag",
+   "kind": "BOOLEAN",
+   "values": {
+    "N": "NotNatural",
+    "Y": "Natural"
+   }
+  },
+  "131": {
+   "name": "QuoteReqID",
+   "kind": "STRING",
+   "values": {}
+  },
+  "132": {
+   "name": "BidPx",
+   "kind": "PRICE",
+   "values": {}
+  },
+  "133": {
+   "name": "OfferPx",
+   "kind": "PRICE",
+   "values": {}
+  },
+  "134": {
+   "name": "BidSize",
+   "kind": "QTY",
+   "values": {}
+  },
+  "135": {
+   "name": "OfferSize",
+   "kind": "QTY",
+   "values": {}
+  },
+  "136": {
+   "name": "NoMiscFees",
+   "kind": "INT",
+   "values": {}
+  },
+  "137": {
+   "name": "MiscFeeAmt",
+   "kind": "AMT",
+   "values": {}
+  },
+  "138": {
+   "name": "MiscFeeCurr",
+   "kind": "CURRENCY",
+   "values": {}
+  },
+  "139": {
+   "name": "MiscFeeType",
+   "kind": "CHAR",
+   "values": {
+    "1": "Regulatory",
+    "2": "Tax",
+    "3": "LocalCommission",
+    "4": "ExchangeFees",
+    "5": "Stamp",
+    "6": "Levy",
+    "7": "Other",
+    "8": "Markup",
+    "9": "ConsumptionTax"
+   }
+  },
+  "140": {
+   "name": "PrevClosePx",
+   "kind": "PRICE",
+   "values": {}
+  },
+  "141": {
+   "name": "ResetSeqNumFlag",
+   "kind": "BOOLEAN",
+   "values": {
+    "N": "No",
+    "Y": "Yes"
+   }
+  },
+  "142": {
+   "name": "SenderLocationID",
+   "kind": "STRING",
+   "values": {}
+  },
+  "143": {
+   "name": "TargetLocationID",
+   "kind": "STRING",
+   "values": {}
+  },
+  "144": {
+   "name": "OnBehalfOfLocationID",
+   "kind": "STRING",
+   "values": {}
+  },
+  "145": {
+   "name": "DeliverToLocationID",
+   "kind": "STRING",
+   "values": {}
+  },
+  "146": {
+   "name": "NoRelatedSym",
+   "kind": "INT",
+   "values": {}
+  },
+  "147": {
+   "name": "Subject",
+   "kind": "STRING",
+   "values": {}
+  },
+  "148": {
+   "name": "Headline",
+   "kind": "STRING",
+   "values": {}
+  },
+  "149": {
+   "name": "URLLink",
+   "kind": "STRING",
+   "values": {}
+  },
+  "150": {
+   "name": "ExecType",
+   "kind": "CHAR",
+   "values": {
+    "0": "New",
+    "1": "PartialFill",
+    "2": "Fill",
+    "3": "DoneForDay",
+    "4": "Canceled",
+    "5": "Replaced",
+    "6": "PendingCancel",
+    "7": "Stopped",
+    "8": "Rejected",
+    "9": "Suspended",
+    "A": "PendingNew",
+    "B": "Calculated",
+    "C": "Expired",
+    "D": "Restated",
+    "E": "PendingReplace"
+   }
+  },
+  "151": {
+   "name": "LeavesQty",
+   "kind": "QTY",
+   "values": {}
+  },
+  "152": {
+   "name": "CashOrderQty",
+   "kind": "QTY",
+   "values": {}
+  },
+  "153": {
+   "name": "AllocAvgPx",
+   "kind": "PRICE",
+   "values": {}
+  },
+  "154": {
+   "name": "AllocNetMoney",
+   "kind": "AMT",
+   "values": {}
+  },
+  "155": {
+   "name": "SettlCurrFxRate",
+   "kind": "FLOAT",
+   "values": {}
+  },
+  "156": {
+   "name": "SettlCurrFxRateCalc",
+   "kind": "CHAR",
+   "values": {}
+  },
+  "157": {
+   "name": "NumDaysInterest",
+   "kind": "INT",
+   "values": {}
+  },
+  "158": {
+   "name": "AccruedInterestRate",
+   "kind": "FLOAT",
+   "values": {}
+  },
+  "159": {
+   "name": "AccruedInterestAmt",
+   "kind": "AMT",
+   "values": {}
+  },
+  "160": {
+   "name": "SettlInstMode",
+   "kind": "CHAR",
+   "values": {
+    "0": "Default",
+    "1": "StandingInstructionsProvided",
+    "2": "SpecificAllocationAccountOverriding",
+    "3": "SpecificAllocationAccountStanding"
+   }
+  },
+  "161": {
+   "name": "AllocText",
+   "kind": "STRING",
+   "values": {}
+  },
+  "162": {
+   "name": "SettlInstID",
+   "kind": "STRING",
+   "values": {}
+  },
+  "163": {
+   "name": "SettlInstTransType",
+   "kind": "CHAR",
+   "values": {
+    "C": "Cancel",
+    "N": "New",
+    "R": "Replace"
+   }
+  },
+  "164": {
+   "name": "EmailThreadID",
+   "kind": "STRING",
+   "values": {}
+  },
+  "165": {
+   "name": "SettlInstSource",
+   "kind": "CHAR",
+   "values": {
+    "1": "BrokerCredit",
+    "2": "Institution"
+   }
+  },
+  "166": {
+   "name": "SettlLocation",
+   "kind": "STRING",
+   "values": {
+    "CED": "CEDEL",
+    "DTC": "DepositoryTrustCompany",
+    "EUR": "EuroClear",
+    "FED": "FederalBookEntry",
+    "ISO Country Code": "LocalMarketSettleLocation",
+    "PNY": "Physical",
+    "PTC": "ParticipantTrustCompany"
+   }
+  },
+  "167": {
+   "name": "SecurityType",
+   "kind": "STRING",
+   "values": {
+    "?": "Wildcard",
+    "BA": "BankersAcceptance",
+    "CB": "ConvertibleBond",
+    "CD": "CertificateOfDeposit",
+    "CMO": "CollateralizedMortgageObligation",
+    "CORP": "CorporateBond",
+    "CP": "CommercialPaper",
+    "CPP": "CorporatePrivatePlacement",
+    "CS": "CommonStock",
+    "FHA": "FederalHousingAuthority",
+    "FHL": "FederalHomeLoan",
+    "FN": "FederalNationalMortgageAssociation",
+    "FOR": "ForeignExchangeContract",
+    "FUT": "Future",
+    "GN": "GovernmentNationalMortgageAssociation",
+    "GOVT": "TreasuriesAgencyDebenture",
+    "IET": "IOETTEMortgage",
+    "MF": "MutualFund",
+    "MIO": "MortgageInterestOnly",
+    "MPO": "MortgagePrincipalOnly",
+    "MPP": "MortgagePrivatePlacement",
+    "MPT": "MiscellaneousPassThrough",
+    "MUNI": "MunicipalBond",
+    "NONE": "NoSecurityType",
+    "OPT": "Option",
+    "PS": "PreferredStock",
+    "RP": "RepurchaseAgreement",
+    "RVRP": "ReverseRepurchaseAgreement",
+    "SL": "StudentLoanMarketingAssociation",
+    "TD": "TimeDeposit",
+    "USTB": "USTreasuryBillOld",
+    "WAR": "Warrant",
+    "ZOO": "CatsTigersAndLions"
+   }
+  },
+  "168": {
+   "name": "EffectiveTime",
+   "kind": "UTCTIMESTAMP",
+   "values": {}
+  },
+  "169": {
+   "name": "StandInstDbType",
+   "kind": "INT",
+   "values": {
+    "0": "Other",
+    "1": "DTCSID",
+    "2": "ThomsonALERT",
+    "3": "AGlobalCustodian"
+   }
+  },
+  "170": {
+   "name": "StandInstDbName",
+   "kind": "STRING",
+   "values": {}
+  },
+  "171": {
+   "name": "StandInstDbID",
+   "kind": "STRING",
+   "values": {}
+  },
+  "172": {
+   "name": "SettlDeliveryType",
+   "kind": "INT",
+   "values": {}
+  },
+  "173": {
+   "name": "SettlDepositoryCode",
+   "kind": "STRING",
+   "values": {}
+  },
+  "174": {
+   "name": "SettlBrkrCode",
+   "kind": "STRING",
+   "values": {}
+  },
+  "175": {
+   "name": "SettlInstCode",
+   "kind": "STRING",
+   "values": {}
+  },
+  "176": {
+   "name": "SecuritySettlAgentName",
+   "kind": "STRING",
+   "values": {}
+  },
+  "177": {
+   "name": "SecuritySettlAgentCode",
+   "kind": "STRING",
+   "values": {}
+  },
+  "178": {
+   "name": "SecuritySettlAgentAcctNum",
+   "kind": "STRING",
+   "values": {}
+  },
+  "179": {
+   "name": "SecuritySettlAgentAcctName",
+   "kind": "STRING",
+   "values": {}
+  },
+  "180": {
+   "name": "SecuritySettlAgentContactName",
+   "kind": "STRING",
+   "values": {}
+  },
+  "181": {
+   "name": "SecuritySettlAgentContactPhone",
+   "kind": "STRING",
+   "values": {}
+  },
+  "182": {
+   "name": "CashSettlAgentName",
+   "kind": "STRING",
+   "values": {}
+  },
+  "183": {
+   "name": "CashSettlAgentCode",
+   "kind": "STRING",
+   "values": {}
+  },
+  "184": {
+   "name": "CashSettlAgentAcctNum",
+   "kind": "STRING",
+   "values": {}
+  },
+  "185": {
+   "name": "CashSettlAgentAcctName",
+   "kind": "STRING",
+   "values": {}
+  },
+  "186": {
+   "name": "CashSettlAgentContactName",
+   "kind": "STRING",
+   "values": {}
+  },
+  "187": {
+   "name": "CashSettlAgentContactPhone",
+   "kind": "STRING",
+   "values": {}
+  },
+  "188": {
+   "name": "BidSpotRate",
+   "kind": "PRICE",
+   "values": {}
+  },
+  "189": {
+   "name": "BidForwardPoints",
+   "kind": "PRICEOFFSET",
+   "values": {}
+  },
+  "190": {
+   "name": "OfferSpotRate",
+   "kind": "PRICE",
+   "values": {}
+  },
+  "191": {
+   "name": "OfferForwardPoints",
+   "kind": "PRICEOFFSET",
+   "values": {}
+  },
+  "192": {
+   "name": "OrderQty2",
+   "kind": "QTY",
+   "values": {}
+  },
+  "193": {
+   "name": "FutSettDate2",
+   "kind": "LOCALMKTDATE",
+   "values": {}
+  },
+  "194": {
+   "name": "LastSpotRate",
+   "kind": "PRICE",
+   "values": {}
+  },
+  "195": {
+   "name": "LastForwardPoints",
+   "kind": "PRICEOFFSET",
+   "values": {}
+  },
+  "196": {
+   "name": "AllocLinkID",
+   "kind": "STRING",
+   "values": {}
+  },
+  "197": {
+   "name": "AllocLinkType",
+   "kind": "INT",
+   "values": {
+    "0": "FXNetting",
+    "1": "FXSwap"
+   }
+  },
+  "198": {
+   "name": "SecondaryOrderID",
+   "kind": "STRING",
+   "values": {}
+  },
+  "199": {
+   "name": "NoIOIQualifiers",
+   "kind": "INT",
+   "values": {}
+  },
+  "200": {
+   "name": "MaturityMonthYear",
+   "kind": "MONTHYEAR",
+   "values": {}
+  },
+  "201": {
+   "name": "PutOrCall",
+   "kind": "INT",
+   "values": {
+    "0": "Put",
+    "1": "Call"
+   }
+  },
+  "202": {
+   "name": "StrikePrice",
+   "kind": "PRICE",
+   "values": {}
+  },
+  "203": {
+   "name": "CoveredOrUncovered",
+   "kind": "INT",
+   "values": {
+    "0": "Covered",
+    "1": "Uncovered"
+   }
+  },
+  "204": {
+   "name": "CustomerOrFirm",
+   "kind": "INT",
+   "values": {
+    "0": "Customer",
+    "1": "Firm"
+   }
+  },
+  "205": {
+   "name": "MaturityDay",
+   "kind": "DAYOFMONTH",
+   "values": {}
+  },
+  "206": {
+   "name": "OptAttribute",
+   "kind": "CHAR",
+   "values": {}
+  },
+  "207": {
+   "name": "SecurityExchange",
+   "kind": "EXCHANGE",
+   "values": {}
+  },
+  "208": {
+   "name": "NotifyBrokerOfCredit",
+   "kind": "BOOLEAN",
+   "values": {
+    "N": "DetailsShouldNotBeCommunicated",
+    "Y": "DetailsShouldBeCommunicated"
+   }
+  },
+  "209": {
+   "name": "AllocHandlInst",
+   "kind": "INT",
+   "values": {
+    "1": "Match",
+    "2": "Forward",
+    "3": "ForwardAndMatch"
+   }
+  },
+  "210": {
+   "name": "MaxShow",
+   "kind": "QTY",
+   "values": {}
+  },
+  "211": {
+   "name": "PegDifference",
+   "kind": "PRICEOFFSET",
+   "values": {}
+  },
+  "212": {
+   "name": "XmlDataLen",
+   "kind": "LENGTH",
+   "values": {}
+  },
+  "213": {
+   "name": "XmlData",
+   "kind": "DATA",
+   "values": {}
+  },
+  "214": {
+   "name": "SettlInstRefID",
+   "kind": "STRING",
+   "values": {}
+  },
+  "215": {
+   "name": "NoRoutingIDs",
+   "kind": "INT",
+   "values": {}
+  },
+  "216": {
+   "name": "RoutingType",
+   "kind": "INT",
+   "values": {
+    "1": "TargetFirm",
+    "2": "TargetList",
+    "3": "BlockFirm",
+    "4": "BlockList"
+   }
+  },
+  "217": {
+   "name": "RoutingID",
+   "kind": "STRING",
+   "values": {}
+  },
+  "218": {
+   "name": "SpreadToBenchmark",
+   "kind": "PRICEOFFSET",
+   "values": {}
+  },
+  "219": {
+   "name": "Benchmark",
+   "kind": "CHAR",
+   "values": {
+    "1": "CURVE",
+    "2": "FiveYR",
+    "3": "OLD5",
+    "4": "TenYR",
+    "5": "OLD10",
+    "6": "ThirtyYR",
+    "7": "OLD30",
+    "8": "ThreeMOLIBOR",
+    "9": "SixMOLIBOR"
+   }
+  },
+  "223": {
+   "name": "CouponRate",
+   "kind": "FLOAT",
+   "values": {}
+  },
+  "231": {
+   "name": "ContractMultiplier",
+   "kind": "FLOAT",
+   "values": {}
+  },
+  "262": {
+   "name": "MDReqID",
+   "kind": "STRING",
+   "values": {}
+  },
+  "263": {
+   "name": "SubscriptionRequestType",
+   "kind": "CHAR",
+   "values": {
+    "0": "Snapshot",
+    "1": "SnapshotAndUpdates",
+    "2": "DisablePreviousSnapshot"
+   }
+  },
+  "264": {
+   "name": "MarketDepth",
+   "kind": "INT",
+   "values": {}
+  },
+  "265": {
+   "name": "MDUpdateType",
+   "kind": "INT",
+   "values": {
+    "0": "FullRefresh",
+    "1": "IncrementalRefresh"
+   }
+  },
+  "266": {
+   "name": "AggregatedBook",
+   "kind": "BOOLEAN",
+   "values": {
+    "N": "BookEntriesShouldNotBeAggregated",
+    "Y": "BookEntriesToBeAggregated"
+   }
+  },
+  "267": {
+   "name": "NoMDEntryTypes",
+   "kind": "INT",
+   "values": {}
+  },
+  "268": {
+   "name": "NoMDEntries",
+   "kind": "INT",
+   "values": {}
+  },
+  "269": {
+   "name": "MDEntryType",
+   "kind": "CHAR",
+   "values": {
+    "0": "Bid",
+    "1": "Offer",
+    "2": "Trade",
+    "3": "IndexValue",
+    "4": "OpeningPrice",
+    "5": "ClosingPrice",
+    "6": "SettlementPrice",
+    "7": "TradingSessionHighPrice",
+    "8": "TradingSessionLowPrice",
+    "9": "TradingSessionVWAPPrice"
+   }
+  },
+  "270": {
+   "name": "MDEntryPx",
+   "kind": "PRICE",
+   "values": {}
+  },
+  "271": {
+   "name": "MDEntrySize",
+   "kind": "QTY",
+   "values": {}
+  },
+  "272": {
+   "name": "MDEntryDate",
+   "kind": "UTCDATE",
+   "values": {}
+  },
+  "273": {
+   "name": "MDEntryTime",
+   "kind": "UTCTIMEONLY",
+   "values": {}
+  },
+  "274": {
+   "name": "TickDirection",
+   "kind": "CHAR",
+   "values": {
+    "0": "PlusTick",
+    "1": "ZeroPlusTick",
+    "2": "MinusTick",
+    "3": "ZeroMinusTick"
+   }
+  },
+  "275": {
+   "name": "MDMkt",
+   "kind": "EXCHANGE",
+   "values": {}
+  },
+  "276": {
+   "name": "QuoteCondition",
+   "kind": "MULTIPLEVALUESTRING",
+   "values": {
+    "A": "Open",
+    "B": "Closed",
+    "C": "ExchangeBest",
+    "D": "ConsolidatedBest",
+    "E": "Locked",
+    "F": "Crossed",
+    "G": "Depth",
+    "H": "FastTrading",
+    "I": "NonFirm"
+   }
+  },
+  "277": {
+   "name": "TradeCondition",
+   "kind": "MULTIPLEVALUESTRING",
+   "values": {
+    "A": "Cash",
+    "B": "AveragePriceTrade",
+    "C": "CashTrade",
+    "D": "NextDay",
+    "E": "Opening",
+    "F": "IntradayTradeDetail",
+    "G": "Rule127Trade",
+    "H": "Rule155Trade",
+    "I": "SoldLast",
+    "J": "NextDayTrade",
+    "K": "Opened",
+    "L": "Seller",
+    "M": "Sold",
+    "N": "StoppedStock"
+   }
+  },
+  "278": {
+   "name": "MDEntryID",
+   "kind": "STRING",
+   "values": {}
+  },
+  "279": {
+   "name": "MDUpdateAction",
+   "kind": "CHAR",
+   "values": {
+    "0": "New",
+    "1": "Change",
+    "2": "Delete"
+   }
+  },
+  "280": {
+   "name": "MDEntryRefID",
+   "kind": "STRING",
+   "values": {}
+  },
+  "281": {
+   "name": "MDReqRejReason",
+   "kind": "CHAR",
+   "values": {
+    "0": "UnknownSymbol",
+    "1": "DuplicateMDReqID",
+    "2": "InsufficientBandwidth",
+    "3": "InsufficientPermissions",
+    "4": "UnsupportedSubscriptionRequestType",
+    "5": "UnsupportedMarketDepth",
+    "6": "UnsupportedMDUpdateType",
+    "7": "UnsupportedAggregatedBook",
+    "8": "UnsupportedMDEntryType"
+   }
+  },
+  "282": {
+   "name": "MDEntryOriginator",
+   "kind": "STRING",
+   "values": {}
+  },
+  "283": {
+   "name": "LocationID",
+   "kind": "STRING",
+   "values": {}
+  },
+  "284": {
+   "name": "DeskID",
+   "kind": "STRING",
+   "values": {}
+  },
+  "285": {
+   "name": "DeleteReason",
+   "kind": "CHAR",
+   "values": {
+    "0": "Cancellation",
+    "1": "Error"
+   }
+  },
+  "286": {
+   "name": "OpenCloseSettleFlag",
+   "kind": "CHAR",
+   "values": {
+    "0": "DailyOpen",
+    "1": "SessionOpen",
+    "2": "DeliverySettlementEntry"
+   }
+  },
+  "287": {
+   "name": "SellerDays",
+   "kind": "INT",
+   "values": {}
+  },
+  "288": {
+   "name": "MDEntryBuyer",
+   "kind": "STRING",
+   "values": {}
+  },
+  "289": {
+   "name": "MDEntrySeller",
+   "kind": "STRING",
+   "values": {}
+  },
+  "290": {
+   "name": "MDEntryPositionNo",
+   "kind": "INT",
+   "values": {}
+  },
+  "291": {
+   "name": "FinancialStatus",
+   "kind": "CHAR",
+   "values": {
+    "1": "Bankrupt"
+   }
+  },
+  "292": {
+   "name": "CorporateAction",
+   "kind": "CHAR",
+   "values": {
+    "A": "ExDividend",
+    "B": "ExDistribution",
+    "C": "ExRights",
+    "D": "New",
+    "E": "ExInterest"
+   }
+  },
+  "293": {
+   "name": "DefBidSize",
+   "kind": "QTY",
+   "values": {}
+  },
+  "294": {
+   "name": "DefOfferSize",
+   "kind": "QTY",
+   "values": {}
+  },
+  "295": {
+   "name": "NoQuoteEntries",
+   "kind": "INT",
+   "values": {}
+  },
+  "296": {
+   "name": "NoQuoteSets",
+   "kind": "INT",
+   "values": {}
+  },
+  "297": {
+   "name": "QuoteAckStatus",
+   "kind": "INT",
+   "values": {
+    "0": "Accepted",
+    "1": "CancelForSymbol",
+    "2": "CanceledForSecurityType",
+    "3": "CanceledForUnderlying",
+    "4": "CanceledAll",
+    "5": "Rejected"
+   }
+  },
+  "298": {
+   "name": "QuoteCancelType",
+   "kind": "INT",
+   "values": {
+    "1": "CancelForOneOrMoreSecurities",
+    "2": "CancelForSecurityType",
+    "3": "CancelForUnderlyingSecurity",
+    "4": "CancelAllQuotes"
+   }
+  },
+  "299": {
+   "name": "QuoteEntryID",
+   "kind": "STRING",
+   "values": {}
+  },
+  "300": {
+   "name": "QuoteRejectReason",
+   "kind": "INT",
+   "values": {
+    "1": "UnknownSymbol",
+    "2": "Exchange",
+    "3": "QuoteRequestExceedsLimit",
+    "4": "TooLateToEnter",
+    "5": "UnknownQuote",
+    "6": "DuplicateQuote",
+    "7": "InvalidBid",
+    "8": "InvalidPrice",
+    "9": "NotAuthorizedToQuoteSecurity"
+   }
+  },
+  "301": {
+   "name": "QuoteResponseLevel",
+   "kind": "INT",
+   "values": {
+    "0": "NoAcknowledgement",
+    "1": "AcknowledgeOnlyNegativeOrErroneousQuotes",
+    "2": "AcknowledgeEachQuoteMessage"
+   }
+  },
+  "302": {
+   "name": "QuoteSetID",
+   "kind": "STRING",
+   "values": {}
+  },
+  "303": {
+   "name": "QuoteRequestType",
+   "kind": "INT",
+   "values": {
+    "1": "Manual",
+    "2": "Automatic"
+   }
+  },
+  "304": {
+   "name": "TotQuoteEntries",
+   "kind": "INT",
+   "values": {}
+  },
+  "305": {
+   "name": "UnderlyingIDSource",
+   "kind": "STRING",
+   "values": {}
+  },
+  "306": {
+   "name": "UnderlyingIssuer",
+   "kind": "STRING",
+   "values": {}
+  },
+  "307": {
+   "name": "UnderlyingSecurityDesc",
+   "kind": "STRING",
+   "values": {}
+  },
+  "308": {
+   "name": "UnderlyingSecurityExchange",
+   "kind": "EXCHANGE",
+   "values": {}
+  },
+  "309": {
+   "name": "UnderlyingSecurityID",
+   "kind": "STRING",
+   "values": {}
+  },
+  "310": {
+   "name": "UnderlyingSecurityType",
+   "kind": "STRING",
+   "values": {}
+  },
+  "311": {
+   "name": "UnderlyingSymbol",
+   "kind": "STRING",
+   "values": {}
+  },
+  "312": {
+   "name": "UnderlyingSymbolSfx",
+   "kind": "STRING",
+   "values": {}
+  },
+  "313": {
+   "name": "UnderlyingMaturityMonthYear",
+   "kind": "MONTHYEAR",
+   "values": {}
+  },
+  "314": {
+   "name": "UnderlyingMaturityDay",
+   "kind": "DAYOFMONTH",
+   "values": {}
+  },
+  "315": {
+   "name": "UnderlyingPutOrCall",
+   "kind": "INT",
+   "values": {}
+  },
+  "316": {
+   "name": "UnderlyingStrikePrice",
+   "kind": "PRICE",
+   "values": {}
+  },
+  "317": {
+   "name": "UnderlyingOptAttribute",
+   "kind": "CHAR",
+   "values": {}
+  },
+  "318": {
+   "name": "UnderlyingCurrency",
+   "kind": "CURRENCY",
+   "values": {}
+  },
+  "319": {
+   "name": "RatioQty",
+   "kind": "QTY",
+   "values": {}
+  },
+  "320": {
+   "name": "SecurityReqID",
+   "kind": "STRING",
+   "values": {}
+  },
+  "321": {
+   "name": "SecurityRequestType",
+   "kind": "INT",
+   "values": {
+    "0": "RequestSecurityIdentityAndSpecifications",
+    "1": "RequestSecurityIdentityForSpecifications",
+    "2": "RequestListSecurityTypes",
+    "3": "RequestListSecurities"
+   }
+  },
+  "322": {
+   "name": "SecurityResponseID",
+   "kind": "STRING",
+   "values": {}
+  },
+  "323": {
+   "name": "SecurityResponseType",
+   "kind": "INT",
+   "values": {
+    "1": "AcceptAsIs",
+    "2": "AcceptWithRevisions",
+    "3": "ListOfSecurityTypesReturnedPerRequest",
+    "4": "ListOfSecuritiesReturnedPerRequest",
+    "5": "RejectSecurityProposal",
+    "6": "CannotMatchSelectionCriteria"
+   }
+  },
+  "324": {
+   "name": "SecurityStatusReqID",
+   "kind": "STRING",
+   "values": {}
+  },
+  "325": {
+   "name": "UnsolicitedIndicator",
+   "kind": "BOOLEAN",
+   "values": {
+    "N": "MessageIsBeingSentAsAResultOfAPriorRequest",
+    "Y": "MessageIsBeingSentUnsolicited"
+   }
+  },
+  "326": {
+   "name": "SecurityTradingStatus",
+   "kind": "INT",
+   "values": {
+    "1": "OpeningDelay",
+    "10": "MarketOnCloseImbalanceSell",
+    "12": "NoMarketImbalance",
+    "13": "NoMarketOnCloseImbalance",
+    "14": "ITSPreOpening",
+    "15": "NewPriceIndication",
+    "16": "TradeDisseminationTime",
+    "17": "ReadyToTrade",
+    "18": "NotAvailableForTrading",
+    "19": "NotTradedOnThisMarket",
+    "2": "TradingHalt",
+    "20": "UnknownOrInvalid",
+    "3": "Resume",
+    "4": "NoOpen",
+    "5": "PriceIndication",
+    "6": "TradingRangeIndication",
+    "7": "MarketImbalanceBuy",
+    "8": "MarketImbalanceSell",
+    "9": "MarketOnCloseImbalanceBuy"
+   }
+  },
+  "327": {
+   "name": "HaltReason",
+   "kind": "CHAR",
+   "values": {
+    "D": "NewsDissemination",
+    "E": "OrderInflux",
+    "I": "OrderImbalance",
+    "M": "AdditionalInformation",
+    "P": "NewsPending",
+    "X": "EquipmentChangeover"
+   }
+  },
+  "328": {
+   "name": "InViewOfCommon",
+   "kind": "BOOLEAN",
+   "values": {
+    "N": "HaltWasNotRelatedToAHaltOfTheCommonStock",
+    "Y": "HaltWasDueToCommonStockBeingHalted"
+   }
+  },
+  "329": {
+   "name": "DueToRelated",
+   "kind": "BOOLEAN",
+   "values": {
+    "N": "NotRelatedToSecurityHalt",
+    "Y": "RelatedToSecurityHalt"
+   }
+  },
+  "330": {
+   "name": "BuyVolume",
+   "kind": "QTY",
+   "values": {}
+  },
+  "331": {
+   "name": "SellVolume",
+   "kind": "QTY",
+   "values": {}
+  },
+  "332": {
+   "name": "HighPx",
+   "kind": "PRICE",
+   "values": {}
+  },
+  "333": {
+   "name": "LowPx",
+   "kind": "PRICE",
+   "values": {}
+  },
+  "334": {
+   "name": "Adjustment",
+   "kind": "INT",
+   "values": {
+    "1": "Cancel",
+    "2": "Error",
+    "3": "Correction"
+   }
+  },
+  "335": {
+   "name": "TradSesReqID",
+   "kind": "STRING",
+   "values": {}
+  },
+  "336": {
+   "name": "TradingSessionID",
+   "kind": "STRING",
+   "values": {}
+  },
+  "337": {
+   "name": "ContraTrader",
+   "kind": "STRING",
+   "values": {}
+  },
+  "338": {
+   "name": "TradSesMethod",
+   "kind": "INT",
+   "values": {
+    "1": "Electronic",
+    "2": "OpenOutcry",
+    "3": "TwoParty"
+   }
+  },
+  "339": {
+   "name": "TradSesMode",
+   "kind": "INT",
+   "values": {
+    "1": "Testing",
+    "2": "Simulated",
+    "3": "Production"
+   }
+  },
+  "340": {
+   "name": "TradSesStatus",
+   "kind": "INT",
+   "values": {
+    "1": "Halted",
+    "2": "Open",
+    "3": "Closed",
+    "4": "PreOpen",
+    "5": "PreClose"
+   }
+  },
+  "341": {
+   "name": "TradSesStartTime",
+   "kind": "UTCTIMESTAMP",
+   "values": {}
+  },
+  "342": {
+   "name": "TradSesOpenTime",
+   "kind": "UTCTIMESTAMP",
+   "values": {}
+  },
+  "343": {
+   "name": "TradSesPreCloseTime",
+   "kind": "UTCTIMESTAMP",
+   "values": {}
+  },
+  "344": {
+   "name": "TradSesCloseTime",
+   "kind": "UTCTIMESTAMP",
+   "values": {}
+  },
+  "345": {
+   "name": "TradSesEndTime",
+   "kind": "UTCTIMESTAMP",
+   "values": {}
+  },
+  "346": {
+   "name": "NumberOfOrders",
+   "kind": "INT",
+   "values": {}
+  },
+  "347": {
+   "name": "MessageEncoding",
+   "kind": "STRING",
+   "values": {
+    "EUC-JP": "EUCJP",
+    "ISO-2022-JP": "ISO2022JP",
+    "Shift_JIS": "ShiftJIS",
+    "UTF-8": "UTF8"
+   }
+  },
+  "348": {
+   "name": "EncodedIssuerLen",
+   "kind": "LENGTH",
+   "values": {}
+  },
+  "349": {
+   "name": "EncodedIssuer",
+   "kind": "DATA",
+   "values": {}
+  },
+  "350": {
+   "name": "EncodedSecurityDescLen",
+   "kind": "LENGTH",
+   "values": {}
+  },
+  "351": {
+   "name": "EncodedSecurityDesc",
+   "kind": "DATA",
+   "values": {}
+  },
+  "352": {
+   "name": "EncodedListExecInstLen",
+   "kind": "LENGTH",
+   "values": {}
+  },
+  "353": {
+   "name": "EncodedListExecInst",
+   "kind": "DATA",
+   "values": {}
+  },
+  "354": {
+   "name": "EncodedTextLen",
+   "kind": "LENGTH",
+   "values": {}
+  },
+  "355": {
+   "name": "EncodedText",
+   "kind": "DATA",
+   "values": {}
+  },
+  "356": {
+   "name": "EncodedSubjectLen",
+   "kind": "LENGTH",
+   "values": {}
+  },
+  "357": {
+   "name": "EncodedSubject",
+   "kind": "DATA",
+   "values": {}
+  },
+  "358": {
+   "name": "EncodedHeadlineLen",
+   "kind": "LENGTH",
+   "values": {}
+  },
+  "359": {
+   "name": "EncodedHeadline",
+   "kind": "DATA",
+   "values": {}
+  },
+  "360": {
+   "name": "EncodedAllocTextLen",
+   "kind": "LENGTH",
+   "values": {}
+  },
+  "361": {
+   "name": "EncodedAllocText",
+   "kind": "DATA",
+   "values": {}
+  },
+  "362": {
+   "name": "EncodedUnderlyingIssuerLen",
+   "kind": "LENGTH",
+   "values": {}
+  },
+  "363": {
+   "name": "EncodedUnderlyingIssuer",
+   "kind": "DATA",
+   "values": {}
+  },
+  "364": {
+   "name": "EncodedUnderlyingSecurityDescLen",
+   "kind": "LENGTH",
+   "values": {}
+  },
+  "365": {
+   "name": "EncodedUnderlyingSecurityDesc",
+   "kind": "DATA",
+   "values": {}
+  },
+  "366": {
+   "name": "AllocPrice",
+   "kind": "PRICE",
+   "values": {}
+  },
+  "367": {
+   "name": "QuoteSetValidUntilTime",
+   "kind": "UTCTIMESTAMP",
+   "values": {}
+  },
+  "368": {
+   "name": "QuoteEntryRejectReason",
+   "kind": "INT",
+   "values": {
+    "1": "UnknownSymbol",
+    "2": "Exchange",
+    "3": "QuoteExceedsLimit",
+    "4": "TooLateToEnter",
+    "5": "UnknownQuote",
+    "6": "DuplicateQuote",
+    "7": "InvalidBidAskSpread",
+    "8": "InvalidPrice",
+    "9": "NotAuthorizedToQuoteSecurity"
+   }
+  },
+  "369": {
+   "name": "LastMsgSeqNumProcessed",
+   "kind": "INT",
+   "values": {}
+  },
+  "370": {
+   "name": "OnBehalfOfSendingTime",
+   "kind": "UTCTIMESTAMP",
+   "values": {}
+  },
+  "371": {
+   "name": "RefTagID",
+   "kind": "INT",
+   "values": {}
+  },
+  "372": {
+   "name": "RefMsgType",
+   "kind": "STRING",
+   "values": {}
+  },
+  "373": {
+   "name": "SessionRejectReason",
+   "kind": "INT",
+   "values": {
+    "0": "InvalidTagNumber",
+    "1": "RequiredTagMissing",
+    "10": "SendingTimeAccuracyProblem",
+    "11": "InvalidMsgType",
+    "2": "TagNotDefinedForThisMessageType",
+    "3": "UndefinedTag",
+    "4": "TagSpecifiedWithoutAValue",
+    "5": "ValueIsIncorrect",
+    "6": "IncorrectDataFormatForValue",
+    "7": "DecryptionProblem",
+    "8": "SignatureProblem",
+    "9": "CompIDProblem"
+   }
+  },
+  "374": {
+   "name": "BidRequestTransType",
+   "kind": "CHAR",
+   "values": {
+    "C": "Cancel",
+    "N": "New"
+   }
+  },
+  "375": {
+   "name": "ContraBroker",
+   "kind": "STRING",
+   "values": {}
+  },
+  "376": {
+   "name": "ComplianceID",
+   "kind": "STRING",
+   "values": {}
+  },
+  "377": {
+   "name": "SolicitedFlag",
+   "kind": "BOOLEAN",
+   "values": {
+    "N": "WasNotSolicited",
+    "Y": "WasSolicited"
+   }
+  },
+  "378": {
+   "name": "ExecRestatementReason",
+   "kind": "INT",
+   "values": {
+    "0": "GTCorporateAction",
+    "1": "GTRenewal",
+    "2": "VerbalChange",
+    "3": "RepricingOfOrder",
+    "4": "BrokerOption",
+    "5": "PartialDeclineOfOrderQty"
+   }
+  },
+  "379": {
+   "name": "BusinessRejectRefID",
+   "kind": "STRING",
+   "values": {}
+  },
+  "380": {
+   "name": "BusinessRejectReason",
+   "kind": "INT",
+   "values": {
+    "0": "Other",
+    "1": "UnknownID",
+    "2": "UnknownSecurity",
+    "3": "UnsupportedMessageType",
+    "4": "ApplicationNotAvailable",
+    "5": "ConditionallyRequiredFieldMissing"
+   }
+  },
+  "381": {
+   "name": "GrossTradeAmt",
+   "kind": "AMT",
+   "values": {}
+  },
+  "382": {
+   "name": "NoContraBrokers",
+   "kind": "INT",
+   "values": {}
+  },
+  "383": {
+   "name": "MaxMessageSize",
+   "kind": "INT",
+   "values": {}
+  },
+  "384": {
+   "name": "NoMsgTypes",
+   "kind": "INT",
+   "values": {}
+  },
+  "385": {
+   "name": "MsgDirection",
+   "kind": "CHAR",
+   "values": {
+    "R": "Receive",
+    "S": "Send"
+   }
+  },
+  "386": {
+   "name": "NoTradingSessions",
+   "kind": "INT",
+   "values": {}
+  },
+  "387": {
+   "name": "TotalVolumeTraded",
+   "kind": "QTY",
+   "values": {}
+  },
+  "388": {
+   "name": "DiscretionInst",
+   "kind": "CHAR",
+   "values": {
+    "0": "RelatedToDisplayedPrice",
+    "1": "RelatedToMarketPrice",
+    "2": "RelatedToPrimaryPrice",
+    "3": "RelatedToLocalPrimaryPrice",
+    "4": "RelatedToMidpointPrice",
+    "5": "RelatedToLastTradePrice"
+   }
+  },
+  "389": {
+   "name": "DiscretionOffset",
+   "kind": "PRICEOFFSET",
+   "values": {}
+  },
+  "390": {
+   "name": "BidID",
+   "kind": "STRING",
+   "values": {}
+  },
+  "391": {
+   "name": "ClientBidID",
+   "kind": "STRING",
+   "values": {}
+  },
+  "392": {
+   "name": "ListName",
+   "kind": "STRING",
+   "values": {}
+  },
+  "393": {
+   "name": "TotalNumSecurities",
+   "kind": "INT",
+   "values": {}
+  },
+  "394": {
+   "name": "BidType",
+   "kind": "INT",
+   "values": {}
+  },
+  "395": {
+   "name": "NumTickets",
+   "kind": "INT",
+   "values": {}
+  },
+  "396": {
+   "name": "SideValue1",
+   "kind": "AMT",
+   "values": {}
+  },
+  "397": {
+   "name": "SideValue2",
+   "kind": "AMT",
+   "values": {}
+  },
+  "398": {
+   "name": "NoBidDescriptors",
+   "kind": "INT",
+   "values": {}
+  },
+  "399": {
+   "name": "BidDescriptorType",
+   "kind": "INT",
+   "values": {}
+  },
+  "400": {
+   "name": "BidDescriptor",
+   "kind": "STRING",
+   "values": {}
+  },
+  "401": {
+   "name": "SideValueInd",
+   "kind": "INT",
+   "values": {}
+  },
+  "402": {
+   "name": "LiquidityPctLow",
+   "kind": "FLOAT",
+   "values": {}
+  },
+  "403": {
+   "name": "LiquidityPctHigh",
+   "kind": "FLOAT",
+   "values": {}
+  },
+  "404": {
+   "name": "LiquidityValue",
+   "kind": "AMT",
+   "values": {}
+  },
+  "405": {
+   "name": "EFPTrackingError",
+   "kind": "FLOAT",
+   "values": {}
+  },
+  "406": {
+   "name": "FairValue",
+   "kind": "AMT",
+   "values": {}
+  },
+  "407": {
+   "name": "OutsideIndexPct",
+   "kind": "FLOAT",
+   "values": {}
+  },
+  "408": {
+   "name": "ValueOfFutures",
+   "kind": "AMT",
+   "values": {}
+  },
+  "409": {
+   "name": "LiquidityIndType",
+   "kind": "INT",
+   "values": {
+    "1": "FiveDayMovingAverage",
+    "2": "TwentyDayMovingAverage",
+    "3": "NormalMarketSize",
+    "4": "Other"
+   }
+  },
+  "410": {
+   "name": "WtAverageLiquidity",
+   "kind": "FLOAT",
+   "values": {}
+  },
+  "411": {
+   "name": "ExchangeForPhysical",
+   "kind": "BOOLEAN",
+   "values": {
+    "N": "False",
+    "Y": "True"
+   }
+  },
+  "412": {
+   "name": "OutMainCntryUIndex",
+   "kind": "AMT",
+   "values": {}
+  },
+  "413": {
+   "name": "CrossPercent",
+   "kind": "FLOAT",
+   "values": {}
+  },
+  "414": {
+   "name": "ProgRptReqs",
+   "kind": "INT",
+   "values": {
+    "1": "BuySideRequests",
+    "2": "SellSideSends",
+    "3": "RealTimeExecutionReports"
+   }
+  },
+  "415": {
+   "name": "ProgPeriodInterval",
+   "kind": "INT",
+   "values": {}
+  },
+  "416": {
+   "name": "IncTaxInd",
+   "kind": "INT",
+   "values": {
+    "1": "Net",
+    "2": "Gross"
+   }
+  },
+  "417": {
+   "name": "NumBidders",
+   "kind": "INT",
+   "values": {}
+  },
+  "418": {
+   "name": "TradeType",
+   "kind": "CHAR",
+   "values": {
+    "A": "Agency",
+    "G": "VWAPGuarantee",
+    "J": "GuaranteedClose",
+    "R": "RiskTrade"
+   }
+  },
+  "419": {
+   "name": "BasisPxType",
+   "kind": "CHAR",
+   "values": {
+    "2": "ClosingPriceAtMorningSession",
+    "3": "ClosingPrice",
+    "4": "CurrentPrice",
+    "5": "SQ",
+    "6": "VWAPThroughADay",
+    "7": "VWAPThroughAMorningSession",
+    "8": "VWAPThroughAnAfternoonSession",
+    "9": "VWAPThroughADayExcept",
+    "A": "VWAPThroughAMorningSessionExcept",
+    "B": "VWAPThroughAnAfternoonSessionExcept",
+    "C": "Strike",
+    "D": "Open",
+    "Z": "Others"
+   }
+  },
+  "420": {
+   "name": "NoBidComponents",
+   "kind": "INT",
+   "values": {}
+  },
+  "421": {
+   "name": "Country",
+   "kind": "STRING",
+   "values": {}
+  },
+  "422": {
+   "name": "TotNoStrikes",
+   "kind": "INT",
+   "values": {}
+  },
+  "423": {
+   "name": "PriceType",
+   "kind": "INT",
+   "values": {
+    "1": "Percentage",
+    "2": "PerUnit",
+    "3": "FixedAmount"
+   }
+  },
+  "424": {
+   "name": "DayOrderQty",
+   "kind": "QTY",
+   "values": {}
+  },
+  "425": {
+   "name": "DayCumQty",
+   "kind": "QTY",
+   "values": {}
+  },
+  "426": {
+   "name": "DayAvgPx",
+   "kind": "PRICE",
+   "values": {}
+  },
+  "427": {
+   "name": "GTBookingInst",
+   "kind": "INT",
+   "values": {
+    "0": "BookOutAllTradesOnDayOfExecution",
+    "1": "AccumulateUntilFilledOrExpired",
+    "2": "AccumulateUntilVerballlyNotifiedOtherwise"
+   }
+  },
+  "428": {
+   "name": "NoStrikes",
+   "kind": "INT",
+   "values": {}
+  },
+  "429": {
+   "name": "ListStatusType",
+   "kind": "INT",
+   "values": {}
+  },
+  "430": {
+   "name": "NetGrossInd",
+   "kind": "INT",
+   "values": {
+    "1": "Net",
+    "2": "Gross"
+   }
+  },
+  "431": {
+   "name": "ListOrderStatus",
+   "kind": "INT",
+   "values": {}
+  },
+  "432": {
+   "name": "ExpireDate",
+   "kind": "LOCALMKTDATE",
+   "values": {}
+  },
+  "433": {
+   "name": "ListExecInstType",
+   "kind": "CHAR",
+   "values": {
+    "1": "Immediate",
+    "2": "WaitForInstruction"
+   }
+  },
+  "434": {
+   "name": "CxlRejResponseTo",
+   "kind": "CHAR",
+   "values": {
+    "1": "OrderCancelRequest",
+    "2": "OrderCancel"
+   }
+  },
+  "435": {
+   "name": "UnderlyingCouponRate",
+   "kind": "FLOAT",
+   "values": {}
+  },
+  "436": {
+   "name": "UnderlyingContractMultiplier",
+   "kind": "FLOAT",
+   "values": {}
+  },
+  "437": {
+   "name": "ContraTradeQty",
+   "kind": "QTY",
+   "values": {}
+  },
+  "438": {
+   "name": "ContraTradeTime",
+   "kind": "UTCTIMESTAMP",
+   "values": {}
+  },
+  "439": {
+   "name": "ClearingFirm",
+   "kind": "STRING",
+   "values": {}
+  },
+  "440": {
+   "name": "ClearingAccount",
+   "kind": "STRING",
+   "values": {}
+  },
+  "441": {
+   "name": "LiquidityNumSecurities",
+   "kind": "INT",
+   "values": {}
+  },
+  "442": {
+   "name": "MultiLegReportingType",
+   "kind": "CHAR",
+   "values": {
+    "1": "SingleSecurity",
+    "2": "IndividualLegOfAMultiLegSecurity",
+    "3": "MultiLegSecurity"
+   }
+  },
+  "443": {
+   "name": "StrikeTime",
+   "kind": "UTCTIMESTAMP",
+   "values": {}
+  },
+  "444": {
+   "name": "ListStatusText",
+   "kind": "STRING",
+   "values": {}
+  },
+  "445": {
+   "name": "EncodedListStatusTextLen",
+   "kind": "LENGTH",
+   "values": {}
+  },
+  "446": {
+   "name": "EncodedListStatusText",
+   "kind": "DATA",
+   "values": {}
+  }
+ },
+ "messages": {
+  "0": {
+   "name": "Heartbeat",
+   "members": [
+    {
+     "Field": [
+      112,
+      false
+     ]
+    }
+   ]
+  },
+  "1": {
+   "name": "TestRequest",
+   "members": [
+    {
+     "Field": [
+      112,
+      true
+     ]
+    }
+   ]
+  },
+  "2": {
+   "name": "ResendRequest",
+   "members": [
+    {
+     "Field": [
+      7,
+      true
+     ]
+    },
+    {
+     "Field": [
+      16,
+      true
+     ]
+    }
+   ]
+  },
+  "3": {
+   "name": "Reject",
+   "members": [
+    {
+     "Field": [
+      45,
+      true
+     ]
+    },
+    {
+     "Field": [
+      371,
+      false
+     ]
+    },
+    {
+     "Field": [
+      372,
+      false
+     ]
+    },
+    {
+     "Field": [
+      373,
+      false
+     ]
+    },
+    {
+     "Field": [
+      58,
+      false
+     ]
+    },
+    {
+     "Field": [
+      354,
+      false
+     ]
+    },
+    {
+     "Field": [
+      355,
+      false
+     ]
+    }
+   ]
+  },
+  "4": {
+   "name": "SequenceReset",
+   "members": [
+    {
+     "Field": [
+      123,
+      false
+     ]
+    },
+    {
+     "Field": [
+      36,
+      true
+     ]
+    }
+   ]
+  },
+  "5": {
+   "name": "Logout",
+   "members": [
+    {
+     "Field": [
+      58,
+      false
+     ]
+    },
+    {
+     "Field": [
+      354,
+      false
+     ]
+    },
+    {
+     "Field": [
+      355,
+      false
+     ]
+    }
+   ]
+  },
+  "6": {
+   "name": "IOI",
+   "members": [
+    {
+     "Field": [
+      23,
+      true
+     ]
+    },
+    {
+     "Field": [
+      28,
+      true
+     ]
+    },
+    {
+     "Field": [
+      26,
+      false
+     ]
+    },
+    {
+     "Field": [
+      55,
+      true
+     ]
+    },
+    {
+     "Field": [
+      65,
+      false
+     ]
+    },
+    {
+     "Field": [
+      48,
+      false
+     ]
+    },
+    {
+     "Field": [
+      22,
+      false
+     ]
+    },
+    {
+     "Field": [
+      167,
+      false
+     ]
+    },
+    {
+     "Field": [
+      200,
+      false
+     ]
+    },
+    {
+     "Field": [
+      205,
+      false
+     ]
+    },
+    {
+     "Field": [
+      201,
+      false
+     ]
+    },
+    {
+     "Field": [
+      202,
+      false
+     ]
+    },
+    {
+     "Field": [
+      206,
+      false
+     ]
+    },
+    {
+     "Field": [
+      231,
+      false
+     ]
+    },
+    {
+     "Field": [
+      223,
+      false
+     ]
+    },
+    {
+     "Field": [
+      207,
+      false
+     ]
+    },
+    {
+     "Field": [
+      106,
+      false
+     ]
+    },
+    {
+     "Field": [
+      348,
+      false
+     ]
+    },
+    {
+     "Field": [
+      349,
+      false
+     ]
+    },
+    {
+     "Field": [
+      107,
+      false
+     ]
+    },
+    {
+     "Field": [
+      350,
+      false
+     ]
+    },
+    {
+     "Field": [
+      351,
+      false
+     ]
+    },
+    {
+     "Field": [
+      54,
+      true
+     ]
+    },
+    {
+     "Field": [
+      27,
+      true
+     ]
+    },
+    {
+     "Field": [
+      44,
+      false
+     ]
+    },
+    {
+     "Field": [
+      15,
+      false
+     ]
+    },
+    {
+     "Field": [
+      62,
+      false
+     ]
+    },
+    {
+     "Field": [
+      25,
+      false
+     ]
+    },
+    {
+     "Field": [
+      130,
+      false
+     ]
+    },
+    {
+     "Group": [
+      199,
+      false,
+      [
+       {
+        "Field": [
+         104,
+         false
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "Field": [
+      58,
+      false
+     ]
+    },
+    {
+     "Field": [
+      354,
+      false
+     ]
+    },
+    {
+     "Field": [
+      355,
+      false
+     ]
+    },
+    {
+     "Field": [
+      60,
+      false
+     ]
+    },
+    {
+     "Field": [
+      149,
+      false
+     ]
+    },
+    {
+     "Group": [
+      215,
+      false,
+      [
+       {
+        "Field": [
+         216,
+         false
+        ]
+       },
+       {
+        "Field": [
+         217,
+         false
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "Field": [
+      218,
+      false
+     ]
+    },
+    {
+     "Field": [
+      219,
+      false
+     ]
+    }
+   ]
+  },
+  "7": {
+   "name": "Advertisement",
+   "members": [
+    {
+     "Field": [
+      2,
+      true
+     ]
+    },
+    {
+     "Field": [
+      5,
+      true
+     ]
+    },
+    {
+     "Field": [
+      3,
+      false
+     ]
+    },
+    {
+     "Field": [
+      55,
+      true
+     ]
+    },
+    {
+     "Field": [
+      65,
+      false
+     ]
+    },
+    {
+     "Field": [
+      48,
+      false
+     ]
+    },
+    {
+     "Field": [
+      22,
+      false
+     ]
+    },
+    {
+     "Field": [
+      167,
+      false
+     ]
+    },
+    {
+     "Field": [
+      200,
+      false
+     ]
+    },
+    {
+     "Field": [
+      205,
+      false
+     ]
+    },
+    {
+     "Field": [
+      201,
+      false
+     ]
+    },
+    {
+     "Field": [
+      202,
+      false
+     ]
+    },
+    {
+     "Field": [
+      206,
+      false
+     ]
+    },
+    {
+     "Field": [
+      231,
+      false
+     ]
+    },
+    {
+     "Field": [
+      223,
+      false
+     ]
+    },
+    {
+     "Field": [
+      207,
+      false
+     ]
+    },
+    {
+     "Field": [
+      106,
+      false
+     ]
+    },
+    {
+     "Field": [
+      348,
+      false
+     ]
+    },
+    {
+     "Field": [
+      349,
+      false
+     ]
+    },
+    {
+     "Field": [
+      107,
+      false
+     ]
+    },
+    {
+     "Field": [
+      350,
+      false
+     ]
+    },
+    {
+     "Field": [
+      351,
+      false
+     ]
+    },
+    {
+     "Field": [
+      4,
+      true
+     ]
+    },
+    {
+     "Field": [
+      53,
+      true
+     ]
+    },
+    {
+     "Field": [
+      44,
+      false
+     ]
+    },
+    {
+     "Field": [
+      15,
+      false
+     ]
+    },
+    {
+     "Field": [
+      75,
+      false
+     ]
+    },
+    {
+     "Field": [
+      60,
+      false
+     ]
+    },
+    {
+     "Field": [
+      58,
+      false
+     ]
+    },
+    {
+     "Field": [
+      354,
+      false
+     ]
+    },
+    {
+     "Field": [
+      355,
+      false
+     ]
+    },
+    {
+     "Field": [
+      149,
+      false
+     ]
+    },
+    {
+     "Field": [
+      30,
+      false
+     ]
+    },
+    {
+     "Field": [
+      336,
+      false
+     ]
+    }
+   ]
+  },
+  "8": {
+   "name": "ExecutionReport",
+   "members": [
+    {
+     "Field": [
+      37,
+      true
+     ]
+    },
+    {
+     "Field": [
+      198,
+      false
+     ]
+    },
+    {
+     "Field": [
+      11,
+      false
+     ]
+    },
+    {
+     "Field": [
+      41,
+      false
+     ]
+    },
+    {
+     "Field": [
+      109,
+      false
+     ]
+    },
+    {
+     "Field": [
+      76,
+      false
+     ]
+    },
+    {
+     "Group": [
+      382,
+      false,
+      [
+       {
+        "Field": [
+         375,
+         false
+        ]
+       },
+       {
+        "Field": [
+         337,
+         false
+        ]
+       },
+       {
+        "Field": [
+         437,
+         false
+        ]
+       },
+       {
+        "Field": [
+         438,
+         false
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "Field": [
+      66,
+      false
+     ]
+    },
+    {
+     "Field": [
+      17,
+      true
+     ]
+    },
+    {
+     "Field": [
+      20,
+      true
+     ]
+    },
+    {
+     "Field": [
+      19,
+      false
+     ]
+    },
+    {
+     "Field": [
+      150,
+      true
+     ]
+    },
+    {
+     "Field": [
+      39,
+      true
+     ]
+    },
+    {
+     "Field": [
+      103,
+      false
+     ]
+    },
+    {
+     "Field": [
+      378,
+      false
+     ]
+    },
+    {
+     "Field": [
+      1,
+      false
+     ]
+    },
+    {
+     "Field": [
+      63,
+      false
+     ]
+    },
+    {
+     "Field": [
+      64,
+      false
+     ]
+    },
+    {
+     "Field": [
+      55,
+      true
+     ]
+    },
+    {
+     "Field": [
+      65,
+      false
+     ]
+    },
+    {
+     "Field": [
+      48,
+      false
+     ]
+    },
+    {
+     "Field": [
+      22,
+      false
+     ]
+    },
+    {
+     "Field": [
+      167,
+      false
+     ]
+    },
+    {
+     "Field": [
+      200,
+      false
+     ]
+    },
+    {
+     "Field": [
+      205,
+      false
+     ]
+    },
+    {
+     "Field": [
+      201,
+      false
+     ]
+    },
+    {
+     "Field": [
+      202,
+      false
+     ]
+    },
+    {
+     "Field": [
+      206,
+      false
+     ]
+    },
+    {
+     "Field": [
+      231,
+      false
+     ]
+    },
+    {
+     "Field": [
+      223,
+      false
+     ]
+    },
+    {
+     "Field": [
+      207,
+      false
+     ]
+    },
+    {
+     "Field": [
+      106,
+      false
+     ]
+    },
+    {
+     "Field": [
+      348,
+      false
+     ]
+    },
+    {
+     "Field": [
+      349,
+      false
+     ]
+    },
+    {
+     "Field": [
+      107,
+      false
+     ]
+    },
+    {
+     "Field": [
+      350,
+      false
+     ]
+    },
+    {
+     "Field": [
+      351,
+      false
+     ]
+    },
+    {
+     "Field": [
+      54,
+      true
+     ]
+    },
+    {
+     "Field": [
+      38,
+      false
+     ]
+    },
+    {
+     "Field": [
+      152,
+      false
+     ]
+    },
+    {
+     "Field": [
+      40,
+      false
+     ]
+    },
+    {
+     "Field": [
+      44,
+      false
+     ]
+    },
+    {
+     "Field": [
+      99,
+      false
+     ]
+    },
+    {
+     "Field": [
+      211,
+      false
+     ]
+    },
+    {
+     "Field": [
+      388,
+      false
+     ]
+    },
+    {
+     "Field": [
+      389,
+      false
+     ]
+    },
+    {
+     "Field": [
+      15,
+      false
+     ]
+    },
+    {
+     "Field": [
+      376,
+      false
+     ]
+    },
+    {
+     "Field": [
+      377,
+      false
+     ]
+    },
+    {
+     "Field": [
+      59,
+      false
+     ]
+    },
+    {
+     "Field": [
+      168,
+      false
+     ]
+    },
+    {
+     "Field": [
+      432,
+      false
+     ]
+    },
+    {
+     "Field": [
+      126,
+      false
+     ]
+    },
+    {
+     "Field": [
+      18,
+      false
+     ]
+    },
+    {
+     "Field": [
+      47,
+      false
+     ]
+    },
+    {
+     "Field": [
+      32,
+      false
+     ]
+    },
+    {
+     "Field": [
+      31,
+      false
+     ]
+    },
+    {
+     "Field": [
+      194,
+      false
+     ]
+    },
+    {
+     "Field": [
+      195,
+      false
+     ]
+    },
+    {
+     "Field": [
+      30,
+      false
+     ]
+    },
+    {
+     "Field": [
+      336,
+      false
+     ]
+    },
+    {
+     "Field": [
+      29,
+      false
+     ]
+    },
+    {
+     "Field": [
+      151,
+      true
+     ]
+    },
+    {
+     "Field": [
+      14,
+      true
+     ]
+    },
+    {
+     "Field": [
+      6,
+      true
+     ]
+    },
+    {
+     "Field": [
+      424,
+      false
+     ]
+    },
+    {
+     "Field": [
+      425,
+      false
+     ]
+    },
+    {
+     "Field": [
+      426,
+      false
+     ]
+    },
+    {
+     "Field": [
+      427,
+      false
+     ]
+    },
+    {
+     "Field": [
+      75,
+      false
+     ]
+    },
+    {
+     "Field": [
+      60,
+      false
+     ]
+    },
+    {
+     "Field": [
+      113,
+      false
+     ]
+    },
+    {
+     "Field": [
+      12,
+      false
+     ]
+    },
+    {
+     "Field": [
+      13,
+      false
+     ]
+    },
+    {
+     "Field": [
+      381,
+      false
+     ]
+    },
+    {
+     "Field": [
+      119,
+      false
+     ]
+    },
+    {
+     "Field": [
+      120,
+      false
+     ]
+    },
+    {
+     "Field": [
+      155,
+      false
+     ]
+    },
+    {
+     "Field": [
+      156,
+      false
+     ]
+    },
+    {
+     "Field": [
+      21,
+      false
+     ]
+    },
+    {
+     "Field": [
+      110,
+      false
+     ]
+    },
+    {
+     "Field": [
+      111,
+      false
+     ]
+    },
+    {
+     "Field": [
+      77,
+      false
+     ]
+    },
+    {
+     "Field": [
+      210,
+      false
+     ]
+    },
+    {
+     "Field": [
+      58,
+      false
+     ]
+    },
+    {
+     "Field": [
+      354,
+      false
+     ]
+    },
+    {
+     "Field": [
+      355,
+      false
+     ]
+    },
+    {
+     "Field": [
+      193,
+      false
+     ]
+    },
+    {
+     "Field": [
+      192,
+      false
+     ]
+    },
+    {
+     "Field": [
+      439,
+      false
+     ]
+    },
+    {
+     "Field": [
+      440,
+      false
+     ]
+    },
+    {
+     "Field": [
+      442,
+      false
+     ]
+    }
+   ]
+  },
+  "9": {
+   "name": "OrderCancelReject",
+   "members": [
+    {
+     "Field": [
+      37,
+      true
+     ]
+    },
+    {
+     "Field": [
+      198,
+      false
+     ]
+    },
+    {
+     "Field": [
+      11,
+      true
+     ]
+    },
+    {
+     "Field": [
+      41,
+      true
+     ]
+    },
+    {
+     "Field": [
+      39,
+      true
+     ]
+    },
+    {
+     "Field": [
+      109,
+      false
+     ]
+    },
+    {
+     "Field": [
+      76,
+      false
+     ]
+    },
+    {
+     "Field": [
+      66,
+      false
+     ]
+    },
+    {
+     "Field": [
+      1,
+      false
+     ]
+    },
+    {
+     "Field": [
+      60,
+      false
+     ]
+    },
+    {
+     "Field": [
+      434,
+      true
+     ]
+    },
+    {
+     "Field": [
+      102,
+      false
+     ]
+    },
+    {
+     "Field": [
+      58,
+      false
+     ]
+    },
+    {
+     "Field": [
+      354,
+      false
+     ]
+    },
+    {
+     "Field": [
+      355,
+      false
+     ]
+    }
+   ]
+  },
+  "A": {
+   "name": "Logon",
+   "members": [
+    {
+     "Field": [
+      98,
+      true
+     ]
+    },
+    {
+     "Field": [
+      108,
+      true
+     ]
+    },
+    {
+     "Field": [
+      95,
+      false
+     ]
+    },
+    {
+     "Field": [
+      96,
+      false
+     ]
+    },
+    {
+     "Field": [
+      141,
+      false
+     ]
+    },
+    {
+     "Field": [
+      383,
+      false
+     ]
+    },
+    {
+     "Group": [
+      384,
+      false,
+      [
+       {
+        "Field": [
+         372,
+         false
+        ]
+       },
+       {
+        "Field": [
+         385,
+         false
+        ]
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  "B": {
+   "name": "News",
+   "members": [
+    {
+     "Field": [
+      42,
+      false
+     ]
+    },
+    {
+     "Field": [
+      61,
+      false
+     ]
+    },
+    {
+     "Field": [
+      148,
+      true
+     ]
+    },
+    {
+     "Field": [
+      358,
+      false
+     ]
+    },
+    {
+     "Field": [
+      359,
+      false
+     ]
+    },
+    {
+     "Group": [
+      215,
+      false,
+      [
+       {
+        "Field": [
+         216,
+         false
+        ]
+       },
+       {
+        "Field": [
+         217,
+         false
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "Group": [
+      146,
+      false,
+      [
+       {
+        "Field": [
+         46,
+         false
+        ]
+       },
+       {
+        "Field": [
+         65,
+         false
+        ]
+       },
+       {
+        "Field": [
+         48,
+         false
+        ]
+       },
+       {
+        "Field": [
+         22,
+         false
+        ]
+       },
+       {
+        "Field": [
+         167,
+         false
+        ]
+       },
+       {
+        "Field": [
+         200,
+         false
+        ]
+       },
+       {
+        "Field": [
+         205,
+         false
+        ]
+       },
+       {
+        "Field": [
+         201,
+         false
+        ]
+       },
+       {
+        "Field": [
+         202,
+         false
+        ]
+       },
+       {
+        "Field": [
+         206,
+         false
+        ]
+       },
+       {
+        "Field": [
+         231,
+         false
+        ]
+       },
+       {
+        "Field": [
+         223,
+         false
+        ]
+       },
+       {
+        "Field": [
+         207,
+         false
+        ]
+       },
+       {
+        "Field": [
+         106,
+         false
+        ]
+       },
+       {
+        "Field": [
+         348,
+         false
+        ]
+       },
+       {
+        "Field": [
+         349,
+         false
+        ]
+       },
+       {
+        "Field": [
+         107,
+         false
+        ]
+       },
+       {
+        "Field": [
+         350,
+         false
+        ]
+       },
+       {
+        "Field": [
+         351,
+         false
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "Group": [
+      33,
+      true,
+      [
+       {
+        "Field": [
+         58,
+         true
+        ]
+       },
+       {
+        "Field": [
+         354,
+         false
+        ]
+       },
+       {
+        "Field": [
+         355,
+         false
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "Field": [
+      149,
+      false
+     ]
+    },
+    {
+     "Field": [
+      95,
+      false
+     ]
+    },
+    {
+     "Field": [
+      96,
+      false
+     ]
+    }
+   ]
+  },
+  "C": {
+   "name": "Email",
+   "members": [
+    {
+     "Field": [
+      164,
+      true
+     ]
+    },
+    {
+     "Field": [
+      94,
+      true
+     ]
+    },
+    {
+     "Field": [
+      42,
+      false
+     ]
+    },
+    {
+     "Field": [
+      147,
+      true
+     ]
+    },
+    {
+     "Field": [
+      356,
+      false
+     ]
+    },
+    {
+     "Field": [
+      357,
+      false
+     ]
+    },
+    {
+     "Group": [
+      215,
+      false,
+      [
+       {
+        "Field": [
+         216,
+         false
+        ]
+       },
+       {
+        "Field": [
+         217,
+         false
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "Group": [
+      146,
+      false,
+      [
+       {
+        "Field": [
+         46,
+         false
+        ]
+       },
+       {
+        "Field": [
+         65,
+         false
+        ]
+       },
+       {
+        "Field": [
+         48,
+         false
+        ]
+       },
+       {
+        "Field": [
+         22,
+         false
+        ]
+       },
+       {
+        "Field": [
+         167,
+         false
+        ]
+       },
+       {
+        "Field": [
+         200,
+         false
+        ]
+       },
+       {
+        "Field": [
+         205,
+         false
+        ]
+       },
+       {
+        "Field": [
+         201,
+         false
+        ]
+       },
+       {
+        "Field": [
+         202,
+         false
+        ]
+       },
+       {
+        "Field": [
+         206,
+         false
+        ]
+       },
+       {
+        "Field": [
+         231,
+         false
+        ]
+       },
+       {
+        "Field": [
+         223,
+         false
+        ]
+       },
+       {
+        "Field": [
+         207,
+         false
+        ]
+       },
+       {
+        "Field": [
+         106,
+         false
+        ]
+       },
+       {
+        "Field": [
+         348,
+         false
+        ]
+       },
+       {
+        "Field": [
+         349,
+         false
+        ]
+       },
+       {
+        "Field": [
+         107,
+         false
+        ]
+       },
+       {
+        "Field": [
+         350,
+         false
+        ]
+       },
+       {
+        "Field": [
+         351,
+         false
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "Field": [
+      37,
+      false
+     ]
+    },
+    {
+     "Field": [
+      11,
+      false
+     ]
+    },
+    {
+     "Group": [
+      33,
+      true,
+      [
+       {
+        "Field": [
+         58,
+         true
+        ]
+       },
+       {
+        "Field": [
+         354,
+         false
+        ]
+       },
+       {
+        "Field": [
+         355,
+         false
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "Field": [
+      95,
+      false
+     ]
+    },
+    {
+     "Field": [
+      96,
+      false
+     ]
+    }
+   ]
+  },
+  "D": {
+   "name": "OrderSingle",
+   "members": [
+    {
+     "Field": [
+      11,
+      true
+     ]
+    },
+    {
+     "Field": [
+      109,
+      false
+     ]
+    },
+    {
+     "Field": [
+      76,
+      false
+     ]
+    },
+    {
+     "Field": [
+      1,
+      false
+     ]
+    },
+    {
+     "Group": [
+      78,
+      false,
+      [
+       {
+        "Field": [
+         79,
+         false
+        ]
+       },
+       {
+        "Field": [
+         80,
+         false
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "Field": [
+      63,
+      false
+     ]
+    },
+    {
+     "Field": [
+      64,
+      false
+     ]
+    },
+    {
+     "Field": [
+      21,
+      true
+     ]
+    },
+    {
+     "Field": [
+      18,
+      false
+     ]
+    },
+    {
+     "Field": [
+      110,
+      false
+     ]
+    },
+    {
+     "Field": [
+      111,
+      false
+     ]
+    },
+    {
+     "Field": [
+      100,
+      false
+     ]
+    },
+    {
+     "Group": [
+      386,
+      false,
+      [
+       {
+        "Field": [
+         336,
+         false
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "Field": [
+      81,
+      false
+     ]
+    },
+    {
+     "Field": [
+      55,
+      true
+     ]
+    },
+    {
+     "Field": [
+      65,
+      false
+     ]
+    },
+    {
+     "Field": [
+      48,
+      false
+     ]
+    },
+    {
+     "Field": [
+      22,
+      false
+     ]
+    },
+    {
+     "Field": [
+      167,
+      false
+     ]
+    },
+    {
+     "Field": [
+      200,
+      false
+     ]
+    },
+    {
+     "Field": [
+      205,
+      false
+     ]
+    },
+    {
+     "Field": [
+      201,
+      false
+     ]
+    },
+    {
+     "Field": [
+      202,
+      false
+     ]
+    },
+    {
+     "Field": [
+      206,
+      false
+     ]
+    },
+    {
+     "Field": [
+      231,
+      false
+     ]
+    },
+    {
+     "Field": [
+      223,
+      false
+     ]
+    },
+    {
+     "Field": [
+      207,
+      false
+     ]
+    },
+    {
+     "Field": [
+      106,
+      false
+     ]
+    },
+    {
+     "Field": [
+      348,
+      false
+     ]
+    },
+    {
+     "Field": [
+      349,
+      false
+     ]
+    },
+    {
+     "Field": [
+      107,
+      false
+     ]
+    },
+    {
+     "Field": [
+      350,
+      false
+     ]
+    },
+    {
+     "Field": [
+      351,
+      false
+     ]
+    },
+    {
+     "Field": [
+      140,
+      false
+     ]
+    },
+    {
+     "Field": [
+      54,
+      true
+     ]
+    },
+    {
+     "Field": [
+      114,
+      false
+     ]
+    },
+    {
+     "Field": [
+      60,
+      true
+     ]
+    },
+    {
+     "Field": [
+      38,
+      false
+     ]
+    },
+    {
+     "Field": [
+      152,
+      false
+     ]
+    },
+    {
+     "Field": [
+      40,
+      true
+     ]
+    },
+    {
+     "Field": [
+      44,
+      false
+     ]
+    },
+    {
+     "Field": [
+      99,
+      false
+     ]
+    },
+    {
+     "Field": [
+      15,
+      false
+     ]
+    },
+    {
+     "Field": [
+      376,
+      false
+     ]
+    },
+    {
+     "Field": [
+      377,
+      false
+     ]
+    },
+    {
+     "Field": [
+      23,
+      false
+     ]
+    },
+    {
+     "Field": [
+      117,
+      false
+     ]
+    },
+    {
+     "Field": [
+      59,
+      false
+     ]
+    },
+    {
+     "Field": [
+      168,
+      false
+     ]
+    },
+    {
+     "Field": [
+      432,
+      false
+     ]
+    },
+    {
+     "Field": [
+      126,
+      false
+     ]
+    },
+    {
+     "Field": [
+      427,
+      false
+     ]
+    },
+    {
+     "Field": [
+      12,
+      false
+     ]
+    },
+    {
+     "Field": [
+      13,
+      false
+     ]
+    },
+    {
+     "Field": [
+      47,
+      false
+     ]
+    },
+    {
+     "Field": [
+      121,
+      false
+     ]
+    },
+    {
+     "Field": [
+      120,
+      false
+     ]
+    },
+    {
+     "Field": [
+      58,
+      false
+     ]
+    },
+    {
+     "Field": [
+      354,
+      false
+     ]
+    },
+    {
+     "Field": [
+      355,
+      false
+     ]
+    },
+    {
+     "Field": [
+      193,
+      false
+     ]
+    },
+    {
+     "Field": [
+      192,
+      false
+     ]
+    },
+    {
+     "Field": [
+      77,
+      false
+     ]
+    },
+    {
+     "Field": [
+      203,
+      false
+     ]
+    },
+    {
+     "Field": [
+      204,
+      false
+     ]
+    },
+    {
+     "Field": [
+      210,
+      false
+     ]
+    },
+    {
+     "Field": [
+      211,
+      false
+     ]
+    },
+    {
+     "Field": [
+      388,
+      false
+     ]
+    },
+    {
+     "Field": [
+      389,
+      false
+     ]
+    },
+    {
+     "Field": [
+      439,
+      false
+     ]
+    },
+    {
+     "Field": [
+      440,
+      false
+     ]
+    }
+   ]
+  },
+  "E": {
+   "name": "OrderList",
+   "members": [
+    {
+     "Field": [
+      66,
+      true
+     ]
+    },
+    {
+     "Field": [
+      390,
+      false
+     ]
+    },
+    {
+     "Field": [
+      391,
+      false
+     ]
+    },
+    {
+     "Field": [
+      414,
+      false
+     ]
+    },
+    {
+     "Field": [
+      394,
+      true
+     ]
+    },
+    {
+     "Field": [
+      415,
+      false
+     ]
+    },
+    {
+     "Field": [
+      433,
+      false
+     ]
+    },
+    {
+     "Field": [
+      69,
+      false
+     ]
+    },
+    {
+     "Field": [
+      352,
+      false
+     ]
+    },
+    {
+     "Field": [
+      353,
+      false
+     ]
+    },
+    {
+     "Field": [
+      68,
+      true
+     ]
+    },
+    {
+     "Group": [
+      73,
+      true,
+      [
+       {
+        "Field": [
+         11,
+         true
+        ]
+       },
+       {
+        "Field": [
+         67,
+         true
+        ]
+       },
+       {
+        "Field": [
+         160,
+         false
+        ]
+       },
+       {
+        "Field": [
+         109,
+         false
+        ]
+       },
+       {
+        "Field": [
+         76,
+         false
+        ]
+       },
+       {
+        "Field": [
+         1,
+         false
+        ]
+       },
+       {
+        "Group": [
+         78,
+         false,
+         [
+          {
+           "Field": [
+            79,
+            false
+           ]
+          },
+          {
+           "Field": [
+            80,
+            false
+           ]
+          }
+         ]
+        ]
+       },
+       {
+        "Field": [
+         63,
+         false
+        ]
+       },
+       {
+        "Field": [
+         64,
+         false
+        ]
+       },
+       {
+        "Field": [
+         21,
+         false
+        ]
+       },
+       {
+        "Field": [
+         18,
+         false
+        ]
+       },
+       {
+        "Field": [
+         110,
+         false
+        ]
+       },
+       {
+        "Field": [
+         111,
+         false
+        ]
+       },
+       {
+        "Field": [
+         100,
+         false
+        ]
+       },
+       {
+        "Group": [
+         386,
+         false,
+         [
+          {
+           "Field": [
+            336,
+            false
+           ]
+          }
+         ]
+        ]
+       },
+       {
+        "Field": [
+         81,
+         false
+        ]
+       },
+       {
+        "Field": [
+         55,
+         true
+        ]
+       },
+       {
+        "Field": [
+         65,
+         false
+        ]
+       },
+       {
+        "Field": [
+         48,
+         false
+        ]
+       },
+       {
+        "Field": [
+         22,
+         false
+        ]
+       },
+       {
+        "Field": [
+         167,
+         false
+        ]
+       },
+       {
+        "Field": [
+         200,
+         false
+        ]
+       },
+       {
+        "Field": [
+         205,
+         false
+        ]
+       },
+       {
+        "Field": [
+         201,
+         false
+        ]
+       },
+       {
+        "Field": [
+         202,
+         false
+        ]
+       },
+       {
+        "Field": [
+         206,
+         false
+        ]
+       },
+       {
+        "Field": [
+         231,
+         false
+        ]
+       },
+       {
+        "Field": [
+         223,
+         false
+        ]
+       },
+       {
+        "Field": [
+         207,
+         false
+        ]
+       },
+       {
+        "Field": [
+         106,
+         false
+        ]
+       },
+       {
+        "Field": [
+         348,
+         false
+        ]
+       },
+       {
+        "Field": [
+         349,
+         false
+        ]
+       },
+       {
+        "Field": [
+         107,
+         false
+        ]
+       },
+       {
+        "Field": [
+         350,
+         false
+        ]
+       },
+       {
+        "Field": [
+         351,
+         false
+        ]
+       },
+       {
+        "Field": [
+         140,
+         false
+        ]
+       },
+       {
+        "Field": [
+         54,
+         true
+        ]
+       },
+       {
+        "Field": [
+         401,
+         false
+        ]
+       },
+       {
+        "Field": [
+         114,
+         false
+        ]
+       },
+       {
+        "Field": [
+         60,
+         false
+        ]
+       },
+       {
+        "Field": [
+         38,
+         false
+        ]
+       },
+       {
+        "Field": [
+         152,
+         false
+        ]
+       },
+       {
+        "Field": [
+         40,
+         false
+        ]
+       },
+       {
+        "Field": [
+         44,
+         false
+        ]
+       },
+       {
+        "Field": [
+         99,
+         false
+        ]
+       },
+       {
+        "Field": [
+         15,
+         false
+        ]
+       },
+       {
+        "Field": [
+         376,
+         false
+        ]
+       },
+       {
+        "Field": [
+         377,
+         false
+        ]
+       },
+       {
+        "Field": [
+         23,
+         false
+        ]
+       },
+       {
+        "Field": [
+         117,
+         false
+        ]
+       },
+       {
+        "Field": [
+         59,
+         false
+        ]
+       },
+       {
+        "Field": [
+         168,
+         false
+        ]
+       },
+       {
+        "Field": [
+         432,
+         false
+        ]
+       },
+       {
+        "Field": [
+         126,
+         false
+        ]
+       },
+       {
+        "Field": [
+         427,
+         false
+        ]
+       },
+       {
+        "Field": [
+         12,
+         false
+        ]
+       },
+       {
+        "Field": [
+         13,
+         false
+        ]
+       },
+       {
+        "Field": [
+         47,
+         false
+        ]
+       },
+       {
+        "Field": [
+         121,
+         false
+        ]
+       },
+       {
+        "Field": [
+         120,
+         false
+        ]
+       },
+       {
+        "Field": [
+         58,
+         false
+        ]
+       },
+       {
+        "Field": [
+         354,
+         false
+        ]
+       },
+       {
+        "Field": [
+         355,
+         false
+        ]
+       },
+       {
+        "Field": [
+         193,
+         false
+        ]
+       },
+       {
+        "Field": [
+         192,
+         false
+        ]
+       },
+       {
+        "Field": [
+         77,
+         false
+        ]
+       },
+       {
+        "Field": [
+         203,
+         false
+        ]
+       },
+       {
+        "Field": [
+         204,
+         false
+        ]
+       },
+       {
+        "Field": [
+         210,
+         false
+        ]
+       },
+       {
+        "Field": [
+         211,
+         false
+        ]
+       },
+       {
+        "Field": [
+         388,
+         false
+        ]
+       },
+       {
+        "Field": [
+         389,
+         false
+        ]
+       },
+       {
+        "Field": [
+         439,
+         false
+        ]
+       },
+       {
+        "Field": [
+         440,
+         false
+        ]
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  "F": {
+   "name": "OrderCancelRequest",
+   "members": [
+    {
+     "Field": [
+      41,
+      true
+     ]
+    },
+    {
+     "Field": [
+      37,
+      false
+     ]
+    },
+    {
+     "Field": [
+      11,
+      true
+     ]
+    },
+    {
+     "Field": [
+      66,
+      false
+     ]
+    },
+    {
+     "Field": [
+      1,
+      false
+     ]
+    },
+    {
+     "Field": [
+      109,
+      false
+     ]
+    },
+    {
+     "Field": [
+      76,
+      false
+     ]
+    },
+    {
+     "Field": [
+      55,
+      true
+     ]
+    },
+    {
+     "Field": [
+      65,
+      false
+     ]
+    },
+    {
+     "Field": [
+      48,
+      false
+     ]
+    },
+    {
+     "Field": [
+      22,
+      false
+     ]
+    },
+    {
+     "Field": [
+      167,
+      false
+     ]
+    },
+    {
+     "Field": [
+      200,
+      false
+     ]
+    },
+    {
+     "Field": [
+      205,
+      false
+     ]
+    },
+    {
+     "Field": [
+      201,
+      false
+     ]
+    },
+    {
+     "Field": [
+      202,
+      false
+     ]
+    },
+    {
+     "Field": [
+      206,
+      false
+     ]
+    },
+    {
+     "Field": [
+      231,
+      false
+     ]
+    },
+    {
+     "Field": [
+      223,
+      false
+     ]
+    },
+    {
+     "Field": [
+      207,
+      false
+     ]
+    },
+    {
+     "Field": [
+      106,
+      false
+     ]
+    },
+    {
+     "Field": [
+      348,
+      false
+     ]
+    },
+    {
+     "Field": [
+      349,
+      false
+     ]
+    },
+    {
+     "Field": [
+      107,
+      false
+     ]
+    },
+    {
+     "Field": [
+      350,
+      false
+     ]
+    },
+    {
+     "Field": [
+      351,
+      false
+     ]
+    },
+    {
+     "Field": [
+      54,
+      true
+     ]
+    },
+    {
+     "Field": [
+      60,
+      true
+     ]
+    },
+    {
+     "Field": [
+      38,
+      false
+     ]
+    },
+    {
+     "Field": [
+      152,
+      false
+     ]
+    },
+    {
+     "Field": [
+      376,
+      false
+     ]
+    },
+    {
+     "Field": [
+      377,
+      false
+     ]
+    },
+    {
+     "Field": [
+      58,
+      false
+     ]
+    },
+    {
+     "Field": [
+      354,
+      false
+     ]
+    },
+    {
+     "Field": [
+      355,
+      false
+     ]
+    }
+   ]
+  },
+  "G": {
+   "name": "OrderCancelReplaceRequest",
+   "members": [
+    {
+     "Field": [
+      37,
+      false
+     ]
+    },
+    {
+     "Field": [
+      109,
+      false
+     ]
+    },
+    {
+     "Field": [
+      76,
+      false
+     ]
+    },
+    {
+     "Field": [
+      41,
+      true
+     ]
+    },
+    {
+     "Field": [
+      11,
+      true
+     ]
+    },
+    {
+     "Field": [
+      66,
+      false
+     ]
+    },
+    {
+     "Field": [
+      1,
+      false
+     ]
+    },
+    {
+     "Group": [
+      78,
+      false,
+      [
+       {
+        "Field": [
+         79,
+         false
+        ]
+       },
+       {
+        "Field": [
+         80,
+         false
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "Field": [
+      63,
+      false
+     ]
+    },
+    {
+     "Field": [
+      64,
+      false
+     ]
+    },
+    {
+     "Field": [
+      21,
+      true
+     ]
+    },
+    {
+     "Field": [
+      18,
+      false
+     ]
+    },
+    {
+     "Field": [
+      110,
+      false
+     ]
+    },
+    {
+     "Field": [
+      111,
+      false
+     ]
+    },
+    {
+     "Field": [
+      100,
+      false
+     ]
+    },
+    {
+     "Group": [
+      386,
+      false,
+      [
+       {
+        "Field": [
+         336,
+         false
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "Field": [
+      55,
+      true
+     ]
+    },
+    {
+     "Field": [
+      65,
+      false
+     ]
+    },
+    {
+     "Field": [
+      48,
+      false
+     ]
+    },
+    {
+     "Field": [
+      22,
+      false
+     ]
+    },
+    {
+     "Field": [
+      167,
+      false
+     ]
+    },
+    {
+     "Field": [
+      200,
+      false
+     ]
+    },
+    {
+     "Field": [
+      205,
+      false
+     ]
+    },
+    {
+     "Field": [
+      201,
+      false
+     ]
+    },
+    {
+     "Field": [
+      202,
+      false
+     ]
+    },
+    {
+     "Field": [
+      206,
+      false
+     ]
+    },
+    {
+     "Field": [
+      231,
+      false
+     ]
+    },
+    {
+     "Field": [
+      223,
+      false
+     ]
+    },
+    {
+     "Field": [
+      207,
+      false
+     ]
+    },
+    {
+     "Field": [
+      106,
+      false
+     ]
+    },
+    {
+     "Field": [
+      348,
+      false
+     ]
+    },
+    {
+     "Field": [
+      349,
+      false
+     ]
+    },
+    {
+     "Field": [
+      107,
+      false
+     ]
+    },
+    {
+     "Field": [
+      350,
+      false
+     ]
+    },
+    {
+     "Field": [
+      351,
+      false
+     ]
+    },
+    {
+     "Field": [
+      54,
+      true
+     ]
+    },
+    {
+     "Field": [
+      60,
+      true
+     ]
+    },
+    {
+     "Field": [
+      38,
+      false
+     ]
+    },
+    {
+     "Field": [
+      152,
+      false
+     ]
+    },
+    {
+     "Field": [
+      40,
+      true
+     ]
+    },
+    {
+     "Field": [
+      44,
+      false
+     ]
+    },
+    {
+     "Field": [
+      99,
+      false
+     ]
+    },
+    {
+     "Field": [
+      211,
+      false
+     ]
+    },
+    {
+     "Field": [
+      388,
+      false
+     ]
+    },
+    {
+     "Field": [
+      389,
+      false
+     ]
+    },
+    {
+     "Field": [
+      376,
+      false
+     ]
+    },
+    {
+     "Field": [
+      377,
+      false
+     ]
+    },
+    {
+     "Field": [
+      15,
+      false
+     ]
+    },
+    {
+     "Field": [
+      59,
+      false
+     ]
+    },
+    {
+     "Field": [
+      168,
+      false
+     ]
+    },
+    {
+     "Field": [
+      432,
+      false
+     ]
+    },
+    {
+     "Field": [
+      126,
+      false
+     ]
+    },
+    {
+     "Field": [
+      427,
+      false
+     ]
+    },
+    {
+     "Field": [
+      12,
+      false
+     ]
+    },
+    {
+     "Field": [
+      13,
+      false
+     ]
+    },
+    {
+     "Field": [
+      47,
+      false
+     ]
+    },
+    {
+     "Field": [
+      121,
+      false
+     ]
+    },
+    {
+     "Field": [
+      120,
+      false
+     ]
+    },
+    {
+     "Field": [
+      58,
+      false
+     ]
+    },
+    {
+     "Field": [
+      354,
+      false
+     ]
+    },
+    {
+     "Field": [
+      355,
+      false
+     ]
+    },
+    {
+     "Field": [
+      193,
+      false
+     ]
+    },
+    {
+     "Field": [
+      192,
+      false
+     ]
+    },
+    {
+     "Field": [
+      77,
+      false
+     ]
+    },
+    {
+     "Field": [
+      203,
+      false
+     ]
+    },
+    {
+     "Field": [
+      204,
+      false
+     ]
+    },
+    {
+     "Field": [
+      210,
+      false
+     ]
+    },
+    {
+     "Field": [
+      114,
+      false
+     ]
+    },
+    {
+     "Field": [
+      439,
+      false
+     ]
+    },
+    {
+     "Field": [
+      440,
+      false
+     ]
+    }
+   ]
+  },
+  "H": {
+   "name": "OrderStatusRequest",
+   "members": [
+    {
+     "Field": [
+      37,
+      false
+     ]
+    },
+    {
+     "Field": [
+      11,
+      true
+     ]
+    },
+    {
+     "Field": [
+      109,
+      false
+     ]
+    },
+    {
+     "Field": [
+      1,
+      false
+     ]
+    },
+    {
+     "Field": [
+      76,
+      false
+     ]
+    },
+    {
+     "Field": [
+      55,
+      true
+     ]
+    },
+    {
+     "Field": [
+      65,
+      false
+     ]
+    },
+    {
+     "Field": [
+      48,
+      false
+     ]
+    },
+    {
+     "Field": [
+      22,
+      false
+     ]
+    },
+    {
+     "Field": [
+      167,
+      false
+     ]
+    },
+    {
+     "Field": [
+      200,
+      false
+     ]
+    },
+    {
+     "Field": [
+      205,
+      false
+     ]
+    },
+    {
+     "Field": [
+      201,
+      false
+     ]
+    },
+    {
+     "Field": [
+      202,
+      false
+     ]
+    },
+    {
+     "Field": [
+      206,
+      false
+     ]
+    },
+    {
+     "Field": [
+      231,
+      false
+     ]
+    },
+    {
+     "Field": [
+      223,
+      false
+     ]
+    },
+    {
+     "Field": [
+      207,
+      false
+     ]
+    },
+    {
+     "Field": [
+      106,
+      false
+     ]
+    },
+    {
+     "Field": [
+      348,
+      false
+     ]
+    },
+    {
+     "Field": [
+      349,
+      false
+     ]
+    },
+    {
+     "Field": [
+      107,
+      false
+     ]
+    },
+    {
+     "Field": [
+      350,
+      false
+     ]
+    },
+    {
+     "Field": [
+      351,
+      false
+     ]
+    },
+    {
+     "Field": [
+      54,
+      true
+     ]
+    }
+   ]
+  },
+  "J": {
+   "name": "Allocation",
+   "members": [
+    {
+     "Field": [
+      70,
+      true
+     ]
+    },
+    {
+     "Field": [
+      71,
+      true
+     ]
+    },
+    {
+     "Field": [
+      72,
+      false
+     ]
+    },
+    {
+     "Field": [
+      196,
+      false
+     ]
+    },
+    {
+     "Field": [
+      197,
+      false
+     ]
+    },
+    {
+     "Group": [
+      73,
+      false,
+      [
+       {
+        "Field": [
+         11,
+         false
+        ]
+       },
+       {
+        "Field": [
+         37,
+         false
+        ]
+       },
+       {
+        "Field": [
+         198,
+         false
+        ]
+       },
+       {
+        "Field": [
+         66,
+         false
+        ]
+       },
+       {
+        "Field": [
+         105,
+         false
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "Group": [
+      124,
+      false,
+      [
+       {
+        "Field": [
+         32,
+         false
+        ]
+       },
+       {
+        "Field": [
+         17,
+         false
+        ]
+       },
+       {
+        "Field": [
+         31,
+         false
+        ]
+       },
+       {
+        "Field": [
+         29,
+         false
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "Field": [
+      54,
+      true
+     ]
+    },
+    {
+     "Field": [
+      55,
+      true
+     ]
+    },
+    {
+     "Field": [
+      65,
+      false
+     ]
+    },
+    {
+     "Field": [
+      48,
+      false
+     ]
+    },
+    {
+     "Field": [
+      22,
+      false
+     ]
+    },
+    {
+     "Field": [
+      167,
+      false
+     ]
+    },
+    {
+     "Field": [
+      200,
+      false
+     ]
+    },
+    {
+     "Field": [
+      205,
+      false
+     ]
+    },
+    {
+     "Field": [
+      201,
+      false
+     ]
+    },
+    {
+     "Field": [
+      202,
+      false
+     ]
+    },
+    {
+     "Field": [
+      206,
+      false
+     ]
+    },
+    {
+     "Field": [
+      231,
+      false
+     ]
+    },
+    {
+     "Field": [
+      223,
+      false
+     ]
+    },
+    {
+     "Field": [
+      207,
+      false
+     ]
+    },
+    {
+     "Field": [
+      106,
+      false
+     ]
+    },
+    {
+     "Field": [
+      348,
+      false
+     ]
+    },
+    {
+     "Field": [
+      349,
+      false
+     ]
+    },
+    {
+     "Field": [
+      107,
+      false
+     ]
+    },
+    {
+     "Field": [
+      350,
+      false
+     ]
+    },
+    {
+     "Field": [
+      351,
+      false
+     ]
+    },
+    {
+     "Field": [
+      53,
+      true
+     ]
+    },
+    {
+     "Field": [
+      30,
+      false
+     ]
+    },
+    {
+     "Field": [
+      336,
+      false
+     ]
+    },
+    {
+     "Field": [
+      6,
+      true
+     ]
+    },
+    {
+     "Field": [
+      15,
+      false
+     ]
+    },
+    {
+     "Field": [
+      74,
+      false
+     ]
+    },
+    {
+     "Field": [
+      75,
+      true
+     ]
+    },
+    {
+     "Field": [
+      60,
+      false
+     ]
+    },
+    {
+     "Field": [
+      63,
+      false
+     ]
+    },
+    {
+     "Field": [
+      64,
+      false
+     ]
+    },
+    {
+     "Field": [
+      381,
+      false
+     ]
+    },
+    {
+     "Field": [
+      118,
+      false
+     ]
+    },
+    {
+     "Field": [
+      77,
+      false
+     ]
+    },
+    {
+     "Field": [
+      58,
+      false
+     ]
+    },
+    {
+     "Field": [
+      354,
+      false
+     ]
+    },
+    {
+     "Field": [
+      355,
+      false
+     ]
+    },
+    {
+     "Field": [
+      157,
+      false
+     ]
+    },
+    {
+     "Field": [
+      158,
+      false
+     ]
+    },
+    {
+     "Group": [
+      78,
+      false,
+      [
+       {
+        "Field": [
+         79,
+         false
+        ]
+       },
+       {
+        "Field": [
+         366,
+         false
+        ]
+       },
+       {
+        "Field": [
+         80,
+         true
+        ]
+       },
+       {
+        "Field": [
+         81,
+         false
+        ]
+       },
+       {
+        "Field": [
+         92,
+         false
+        ]
+       },
+       {
+        "Field": [
+         208,
+         false
+        ]
+       },
+       {
+        "Field": [
+         209,
+         false
+        ]
+       },
+       {
+        "Field": [
+         161,
+         false
+        ]
+       },
+       {
+        "Field": [
+         360,
+         false
+        ]
+       },
+       {
+        "Field": [
+         361,
+         false
+        ]
+       },
+       {
+        "Field": [
+         76,
+         false
+        ]
+       },
+       {
+        "Field": [
+         109,
+         false
+        ]
+       },
+       {
+        "Field": [
+         12,
+         false
+        ]
+       },
+       {
+        "Field": [
+         13,
+         false
+        ]
+       },
+       {
+        "Field": [
+         153,
+         false
+        ]
+       },
+       {
+        "Field": [
+         154,
+         false
+        ]
+       },
+       {
+        "Field": [
+         119,
+         false
+        ]
+       },
+       {
+        "Field": [
+         120,
+         false
+        ]
+       },
+       {
+        "Field": [
+         155,
+         false
+        ]
+       },
+       {
+        "Field": [
+         156,
+         false
+        ]
+       },
+       {
+        "Field": [
+         159,
+         false
+        ]
+       },
+       {
+        "Field": [
+         160,
+         false
+        ]
+       },
+       {
+        "Group": [
+         136,
+         false,
+         [
+          {
+           "Field": [
+            137,
+            false
+           ]
+          },
+          {
+           "Field": [
+            138,
+            false
+           ]
+          },
+          {
+           "Field": [
+            139,
+            false
+           ]
+          }
+         ]
+        ]
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  "K": {
+   "name": "ListCancelRequest",
+   "members": [
+    {
+     "Field": [
+      66,
+      true
+     ]
+    },
+    {
+     "Field": [
+      60,
+      true
+     ]
+    },
+    {
+     "Field": [
+      58,
+      false
+     ]
+    },
+    {
+     "Field": [
+      354,
+      false
+     ]
+    },
+    {
+     "Field": [
+      355,
+      false
+     ]
+    }
+   ]
+  },
+  "L": {
+   "name": "ListExecute",
+   "members": [
+    {
+     "Field": [
+      66,
+      true
+     ]
+    },
+    {
+     "Field": [
+      391,
+      false
+     ]
+    },
+    {
+     "Field": [
+      390,
+      false
+     ]
+    },
+    {
+     "Field": [
+      60,
+      true
+     ]
+    },
+    {
+     "Field": [
+      58,
+      false
+     ]
+    },
+    {
+     "Field": [
+      354,
+      false
+     ]
+    },
+    {
+     "Field": [
+      355,
+      false
+     ]
+    }
+   ]
+  },
+  "M": {
+   "name": "ListStatusRequest",
+   "members": [
+    {
+     "Field": [
+      66,
+      true
+     ]
+    },
+    {
+     "Field": [
+      58,
+      false
+     ]
+    },
+    {
+     "Field": [
+      354,
+      false
+     ]
+    },
+    {
+     "Field": [
+      355,
+      false
+     ]
+    }
+   ]
+  },
+  "N": {
+   "name": "ListStatus",
+   "members": [
+    {
+     "Field": [
+      66,
+      true
+     ]
+    },
+    {
+     "Field": [
+      429,
+      true
+     ]
+    },
+    {
+     "Field": [
+      82,
+      true
+     ]
+    },
+    {
+     "Field": [
+      431,
+      true
+     ]
+    },
+    {
+     "Field": [
+      83,
+      true
+     ]
+    },
+    {
+     "Field": [
+      444,
+      false
+     ]
+    },
+    {
+     "Field": [
+      445,
+      false
+     ]
+    },
+    {
+     "Field": [
+      446,
+      false
+     ]
+    },
+    {
+     "Field": [
+      60,
+      false
+     ]
+    },
+    {
+     "Field": [
+      68,
+      true
+     ]
+    },
+    {
+     "Group": [
+      73,
+      true,
+      [
+       {
+        "Field": [
+         11,
+         true
+        ]
+       },
+       {
+        "Field": [
+         14,
+         true
+        ]
+       },
+       {
+        "Field": [
+         39,
+         true
+        ]
+       },
+       {
+        "Field": [
+         151,
+         true
+        ]
+       },
+       {
+        "Field": [
+         84,
+         true
+        ]
+       },
+       {
+        "Field": [
+         6,
+         true
+        ]
+       },
+       {
+        "Field": [
+         103,
+         false
+        ]
+       },
+       {
+        "Field": [
+         58,
+         false
+        ]
+       },
+       {
+        "Field": [
+         354,
+         false
+        ]
+       },
+       {
+        "Field": [
+         355,
+         false
+        ]
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  "P": {
+   "name": "AllocationInstructionAck",
+   "members": [
+    {
+     "Field": [
+      109,
+      false
+     ]
+    },
+    {
+     "Field": [
+      76,
+      false
+     ]
+    },
+    {
+     "Field": [
+      70,
+      true
+     ]
+    },
+    {
+     "Field": [
+      75,
+      true
+     ]
+    },
+    {
+     "Field": [
+      60,
+      false
+     ]
+    },
+    {
+     "Field": [
+      87,
+      true
+     ]
+    },
+    {
+     "Field": [
+      88,
+      false
+     ]
+    },
+    {
+     "Field": [
+      58,
+      false
+     ]
+    },
+    {
+     "Field": [
+      354,
+      false
+     ]
+    },
+    {
+     "Field": [
+      355,
+      false
+     ]
+    }
+   ]
+  },
+  "Q": {
+   "name": "DontKnowTrade",
+   "members": [
+    {
+     "Field": [
+      37,
+      true
+     ]
+    },
+    {
+     "Field": [
+      17,
+      true
+     ]
+    },
+    {
+     "Field": [
+      127,
+      true
+     ]
+    },
+    {
+     "Field": [
+      55,
+      true
+     ]
+    },
+    {
+     "Field": [
+      65,
+      false
+     ]
+    },
+    {
+     "Field": [
+      48,
+      false
+     ]
+    },
+    {
+     "Field": [
+      22,
+      false
+     ]
+    },
+    {
+     "Field": [
+      167,
+      false
+     ]
+    },
+    {
+     "Field": [
+      200,
+      false
+     ]
+    },
+    {
+     "Field": [
+      205,
+      false
+     ]
+    },
+    {
+     "Field": [
+      201,
+      false
+     ]
+    },
+    {
+     "Field": [
+      202,
+      false
+     ]
+    },
+    {
+     "Field": [
+      206,
+      false
+     ]
+    },
+    {
+     "Field": [
+      231,
+      false
+     ]
+    },
+    {
+     "Field": [
+      223,
+      false
+     ]
+    },
+    {
+     "Field": [
+      207,
+      false
+     ]
+    },
+    {
+     "Field": [
+      106,
+      false
+     ]
+    },
+    {
+     "Field": [
+      348,
+      false
+     ]
+    },
+    {
+     "Field": [
+      349,
+      false
+     ]
+    },
+    {
+     "Field": [
+      107,
+      false
+     ]
+    },
+    {
+     "Field": [
+      350,
+      false
+     ]
+    },
+    {
+     "Field": [
+      351,
+      false
+     ]
+    },
+    {
+     "Field": [
+      54,
+      true
+     ]
+    },
+    {
+     "Field": [
+      38,
+      false
+     ]
+    },
+    {
+     "Field": [
+      152,
+      false
+     ]
+    },
+    {
+     "Field": [
+      32,
+      false
+     ]
+    },
+    {
+     "Field": [
+      31,
+      false
+     ]
+    },
+    {
+     "Field": [
+      58,
+      false
+     ]
+    },
+    {
+     "Field": [
+      354,
+      false
+     ]
+    },
+    {
+     "Field": [
+      355,
+      false
+     ]
+    }
+   ]
+  },
+  "R": {
+   "name": "QuoteRequest",
+   "members": [
+    {
+     "Field": [
+      131,
+      true
+     ]
+    },
+    {
+     "Group": [
+      146,
+      true,
+      [
+       {
+        "Field": [
+         55,
+         true
+        ]
+       },
+       {
+        "Field": [
+         65,
+         false
+        ]
+       },
+       {
+        "Field": [
+         48,
+         false
+        ]
+       },
+       {
+        "Field": [
+         22,
+         false
+        ]
+       },
+       {
+        "Field": [
+         167,
+         false
+        ]
+       },
+       {
+        "Field": [
+         200,
+         false
+        ]
+       },
+       {
+        "Field": [
+         205,
+         false
+        ]
+       },
+       {
+        "Field": [
+         201,
+         false
+        ]
+       },
+       {
+        "Field": [
+         202,
+         false
+        ]
+       },
+       {
+        "Field": [
+         206,
+         false
+        ]
+       },
+       {
+        "Field": [
+         231,
+         false
+        ]
+       },
+       {
+        "Field": [
+         223,
+         false
+        ]
+       },
+       {
+        "Field": [
+         207,
+         false
+        ]
+       },
+       {
+        "Field": [
+         106,
+         false
+        ]
+       },
+       {
+        "Field": [
+         348,
+         false
+        ]
+       },
+       {
+        "Field": [
+         349,
+         false
+        ]
+       },
+       {
+        "Field": [
+         107,
+         false
+        ]
+       },
+       {
+        "Field": [
+         350,
+         false
+        ]
+       },
+       {
+        "Field": [
+         351,
+         false
+        ]
+       },
+       {
+        "Field": [
+         140,
+         false
+        ]
+       },
+       {
+        "Field": [
+         303,
+         false
+        ]
+       },
+       {
+        "Field": [
+         336,
+         false
+        ]
+       },
+       {
+        "Field": [
+         54,
+         false
+        ]
+       },
+       {
+        "Field": [
+         38,
+         false
+        ]
+       },
+       {
+        "Field": [
+         64,
+         false
+        ]
+       },
+       {
+        "Field": [
+         40,
+         false
+        ]
+       },
+       {
+        "Field": [
+         193,
+         false
+        ]
+       },
+       {
+        "Field": [
+         192,
+         false
+        ]
+       },
+       {
+        "Field": [
+         126,
+         false
+        ]
+       },
+       {
+        "Field": [
+         60,
+         false
+        ]
+       },
+       {
+        "Field": [
+         15,
+         false
+        ]
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  "S": {
+   "name": "Quote",
+   "members": [
+    {
+     "Field": [
+      131,
+      false
+     ]
+    },
+    {
+     "Field": [
+      117,
+      true
+     ]
+    },
+    {
+     "Field": [
+      301,
+      false
+     ]
+    },
+    {
+     "Field": [
+      336,
+      false
+     ]
+    },
+    {
+     "Field": [
+      55,
+      true
+     ]
+    },
+    {
+     "Field": [
+      65,
+      false
+     ]
+    },
+    {
+     "Field": [
+      48,
+      false
+     ]
+    },
+    {
+     "Field": [
+      22,
+      false
+     ]
+    },
+    {
+     "Field": [
+      167,
+      false
+     ]
+    },
+    {
+     "Field": [
+      200,
+      false
+     ]
+    },
+    {
+     "Field": [
+      205,
+      false
+     ]
+    },
+    {
+     "Field": [
+      201,
+      false
+     ]
+    },
+    {
+     "Field": [
+      202,
+      false
+     ]
+    },
+    {
+     "Field": [
+      206,
+      false
+     ]
+    },
+    {
+     "Field": [
+      231,
+      false
+     ]
+    },
+    {
+     "Field": [
+      223,
+      false
+     ]
+    },
+    {
+     "Field": [
+      207,
+      false
+     ]
+    },
+    {
+     "Field": [
+      106,
+      false
+     ]
+    },
+    {
+     "Field": [
+      348,
+      false
+     ]
+    },
+    {
+     "Field": [
+      349,
+      false
+     ]
+    },
+    {
+     "Field": [
+      107,
+      false
+     ]
+    },
+    {
+     "Field": [
+      350,
+      false
+     ]
+    },
+    {
+     "Field": [
+      351,
+      false
+     ]
+    },
+    {
+     "Field": [
+      132,
+      false
+     ]
+    },
+    {
+     "Field": [
+      133,
+      false
+     ]
+    },
+    {
+     "Field": [
+      134,
+      false
+     ]
+    },
+    {
+     "Field": [
+      135,
+      false
+     ]
+    },
+    {
+     "Field": [
+      62,
+      false
+     ]
+    },
+    {
+     "Field": [
+      188,
+      false
+     ]
+    },
+    {
+     "Field": [
+      190,
+      false
+     ]
+    },
+    {
+     "Field": [
+      189,
+      false
+     ]
+    },
+    {
+     "Field": [
+      191,
+      false
+     ]
+    },
+    {
+     "Field": [
+      60,
+      false
+     ]
+    },
+    {
+     "Field": [
+      64,
+      false
+     ]
+    },
+    {
+     "Field": [
+      40,
+      false
+     ]
+    },
+    {
+     "Field": [
+      193,
+      false
+     ]
+    },
+    {
+     "Field": [
+      192,
+      false
+     ]
+    },
+    {
+     "Field": [
+      15,
+      false
+     ]
+    }
+   ]
+  },
+  "T": {
+   "name": "SettlementInstructions",
+   "members": [
+    {
+     "Field": [
+      162,
+      true
+     ]
+    },
+    {
+     "Field": [
+      163,
+      true
+     ]
+    },
+    {
+     "Field": [
+      214,
+      true
+     ]
+    },
+    {
+     "Field": [
+      160,
+      true
+     ]
+    },
+    {
+     "Field": [
+      165,
+      true
+     ]
+    },
+    {
+     "Field": [
+      79,
+      true
+     ]
+    },
+    {
+     "Field": [
+      166,
+      false
+     ]
+    },
+    {
+     "Field": [
+      75,
+      false
+     ]
+    },
+    {
+     "Field": [
+      70,
+      false
+     ]
+    },
+    {
+     "Field": [
+      30,
+      false
+     ]
+    },
+    {
+     "Field": [
+      336,
+      false
+     ]
+    },
+    {
+     "Field": [
+      54,
+      false
+     ]
+    },
+    {
+     "Field": [
+      167,
+      false
+     ]
+    },
+    {
+     "Field": [
+      168,
+      false
+     ]
+    },
+    {
+     "Field": [
+      60,
+      true
+     ]
+    },
+    {
+     "Field": [
+      109,
+      false
+     ]
+    },
+    {
+     "Field": [
+      76,
+      false
+     ]
+    },
+    {
+     "Field": [
+      169,
+      false
+     ]
+    },
+    {
+     "Field": [
+      170,
+      false
+     ]
+    },
+    {
+     "Field": [
+      171,
+      false
+     ]
+    },
+    {
+     "Field": [
+      172,
+      false
+     ]
+    },
+    {
+     "Field": [
+      173,
+      false
+     ]
+    },
+    {
+     "Field": [
+      174,
+      false
+     ]
+    },
+    {
+     "Field": [
+      175,
+      false
+     ]
+    },
+    {
+     "Field": [
+      176,
+      false
+     ]
+    },
+    {
+     "Field": [
+      177,
+      false
+     ]
+    },
+    {
+     "Field": [
+      178,
+      false
+     ]
+    },
+    {
+     "Field": [
+      179,
+      false
+     ]
+    },
+    {
+     "Field": [
+      180,
+      false
+     ]
+    },
+    {
+     "Field": [
+      181,
+      false
+     ]
+    },
+    {
+     "Field": [
+      182,
+      false
+     ]
+    },
+    {
+     "Field": [
+      183,
+      false
+     ]
+    },
+    {
+     "Field": [
+      184,
+      false
+     ]
+    },
+    {
+     "Field": [
+      185,
+      false
+     ]
+    },
+    {
+     "Field": [
+      186,
+      false
+     ]
+    },
+    {
+     "Field": [
+      187,
+      false
+     ]
+    }
+   ]
+  },
+  "V": {
+   "name": "MarketDataRequest",
+   "members": [
+    {
+     "Field": [
+      262,
+      true
+     ]
+    },
+    {
+     "Field": [
+      263,
+      true
+     ]
+    },
+    {
+     "Field": [
+      264,
+      true
+     ]
+    },
+    {
+     "Field": [
+      265,
+      false
+     ]
+    },
+    {
+     "Field": [
+      266,
+      false
+     ]
+    },
+    {
+     "Group": [
+      267,
+      true,
+      [
+       {
+        "Field": [
+         269,
+         true
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "Group": [
+      146,
+      true,
+      [
+       {
+        "Field": [
+         55,
+         true
+        ]
+       },
+       {
+        "Field": [
+         65,
+         false
+        ]
+       },
+       {
+        "Field": [
+         48,
+         false
+        ]
+       },
+       {
+        "Field": [
+         22,
+         false
+        ]
+       },
+       {
+        "Field": [
+         167,
+         false
+        ]
+       },
+       {
+        "Field": [
+         200,
+         false
+        ]
+       },
+       {
+        "Field": [
+         205,
+         false
+        ]
+       },
+       {
+        "Field": [
+         201,
+         false
+        ]
+       },
+       {
+        "Field": [
+         202,
+         false
+        ]
+       },
+       {
+        "Field": [
+         206,
+         false
+        ]
+       },
+       {
+        "Field": [
+         231,
+         false
+        ]
+       },
+       {
+        "Field": [
+         223,
+         false
+        ]
+       },
+       {
+        "Field": [
+         207,
+         false
+        ]
+       },
+       {
+        "Field": [
+         106,
+         false
+        ]
+       },
+       {
+        "Field": [
+         348,
+         false
+        ]
+       },
+       {
+        "Field": [
+         349,
+         false
+        ]
+       },
+       {
+        "Field": [
+         107,
+         false
+        ]
+       },
+       {
+        "Field": [
+         350,
+         false
+        ]
+       },
+       {
+        "Field": [
+         351,
+         false
+        ]
+       },
+       {
+        "Field": [
+         336,
+         false
+        ]
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  "W": {
+   "name": "MarketDataSnapshotFullRefresh",
+   "members": [
+    {
+     "Field": [
+      262,
+      false
+     ]
+    },
+    {
+     "Field": [
+      55,
+      true
+     ]
+    },
+    {
+     "Field": [
+      65,
+      false
+     ]
+    },
+    {
+     "Field": [
+      48,
+      false
+     ]
+    },
+    {
+     "Field": [
+      22,
+      false
+     ]
+    },
+    {
+     "Field": [
+      167,
+      false
+     ]
+    },
+    {
+     "Field": [
+      200,
+      false
+     ]
+    },
+    {
+     "Field": [
+      205,
+      false
+     ]
+    },
+    {
+     "Field": [
+      201,
+      false
+     ]
+    },
+    {
+     "Field": [
+      202,
+      false
+     ]
+    },
+    {
+     "Field": [
+      206,
+      false
+     ]
+    },
+    {
+     "Field": [
+      231,
+      false
+     ]
+    },
+    {
+     "Field": [
+      223,
+      false
+     ]
+    },
+    {
+     "Field": [
+      207,
+      false
+     ]
+    },
+    {
+     "Field": [
+      106,
+      false
+     ]
+    },
+    {
+     "Field": [
+      348,
+      false
+     ]
+    },
+    {
+     "Field": [
+      349,
+      false
+     ]
+    },
+    {
+     "Field": [
+      107,
+      false
+     ]
+    },
+    {
+     "Field": [
+      350,
+      false
+     ]
+    },
+    {
+     "Field": [
+      351,
+      false
+     ]
+    },
+    {
+     "Field": [
+      291,
+      false
+     ]
+    },
+    {
+     "Field": [
+      292,
+      false
+     ]
+    },
+    {
+     "Field": [
+      387,
+      false
+     ]
+    },
+    {
+     "Group": [
+      268,
+      true,
+      [
+       {
+        "Field": [
+         269,
+         true
+        ]
+       },
+       {
+        "Field": [
+         270,
+         true
+        ]
+       },
+       {
+        "Field": [
+         15,
+         false
+        ]
+       },
+       {
+        "Field": [
+         271,
+         false
+        ]
+       },
+       {
+        "Field": [
+         272,
+         false
+        ]
+       },
+       {
+        "Field": [
+         273,
+         false
+        ]
+       },
+       {
+        "Field": [
+         274,
+         false
+        ]
+       },
+       {
+        "Field": [
+         275,
+         false
+        ]
+       },
+       {
+        "Field": [
+         336,
+         false
+        ]
+       },
+       {
+        "Field": [
+         276,
+         false
+        ]
+       },
+       {
+        "Field": [
+         277,
+         false
+        ]
+       },
+       {
+        "Field": [
+         282,
+         false
+        ]
+       },
+       {
+        "Field": [
+         283,
+         false
+        ]
+       },
+       {
+        "Field": [
+         284,
+         false
+        ]
+       },
+       {
+        "Field": [
+         286,
+         false
+        ]
+       },
+       {
+        "Field": [
+         59,
+         false
+        ]
+       },
+       {
+        "Field": [
+         432,
+         false
+        ]
+       },
+       {
+        "Field": [
+         126,
+         false
+        ]
+       },
+       {
+        "Field": [
+         110,
+         false
+        ]
+       },
+       {
+        "Field": [
+         18,
+         false
+        ]
+       },
+       {
+        "Field": [
+         287,
+         false
+        ]
+       },
+       {
+        "Field": [
+         37,
+         false
+        ]
+       },
+       {
+        "Field": [
+         299,
+         false
+        ]
+       },
+       {
+        "Field": [
+         288,
+         false
+        ]
+       },
+       {
+        "Field": [
+         289,
+         false
+        ]
+       },
+       {
+        "Field": [
+         346,
+         false
+        ]
+       },
+       {
+        "Field": [
+         290,
+         false
+        ]
+       },
+       {
+        "Field": [
+         58,
+         false
+        ]
+       },
+       {
+        "Field": [
+         354,
+         false
+        ]
+       },
+       {
+        "Field": [
+         355,
+         false
+        ]
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  "X": {
+   "name": "MarketDataIncrementalRefresh",
+   "members": [
+    {
+     "Field": [
+      262,
+      false
+     ]
+    },
+    {
+     "Group": [
+      268,
+      true,
+      [
+       {
+        "Field": [
+         279,
+         true
+        ]
+       },
+       {
+        "Field": [
+         285,
+         false
+        ]
+       },
+       {
+        "Field": [
+         269,
+         false
+        ]
+       },
+       {
+        "Field": [
+         278,
+         false
+        ]
+       },
+       {
+        "Field": [
+         280,
+         false
+        ]
+       },
+       {
+        "Field": [
+         55,
+         false
+        ]
+       },
+       {
+        "Field": [
+         65,
+         false
+        ]
+       },
+       {
+        "Field": [
+         48,
+         false
+        ]
+       },
+       {
+        "Field": [
+         22,
+         false
+        ]
+       },
+       {
+        "Field": [
+         167,
+         false
+        ]
+       },
+       {
+        "Field": [
+         200,
+         false
+        ]
+       },
+       {
+        "Field": [
+         205,
+         false
+        ]
+       },
+       {
+        "Field": [
+         201,
+         false
+        ]
+       },
+       {
+        "Field": [
+         202,
+         false
+        ]
+       },
+       {
+        "Field": [
+         206,
+         false
+        ]
+       },
+       {
+        "Field": [
+         231,
+         false
+        ]
+       },
+       {
+        "Field": [
+         223,
+         false
+        ]
+       },
+       {
+        "Field": [
+         207,
+         false
+        ]
+       },
+       {
+        "Field": [
+         106,
+         false
+        ]
+       },
+       {
+        "Field": [
+         348,
+         false
+        ]
+       },
+       {
+        "Field": [
+         349,
+         false
+        ]
+       },
+       {
+        "Field": [
+         107,
+         false
+        ]
+       },
+       {
+        "Field": [
+         350,
+         false
+        ]
+       },
+       {
+        "Field": [
+         351,
+         false
+        ]
+       },
+       {
+        "Field": [
+         291,
+         false
+        ]
+       },
+       {
+        "Field": [
+         292,
+         false
+        ]
+       },
+       {
+        "Field": [
+         270,
+         false
+        ]
+       },
+       {
+        "Field": [
+         15,
+         false
+        ]
+       },
+       {
+        "Field": [
+         271,
+         false
+        ]
+       },
+       {
+        "Field": [
+         272,
+         false
+        ]
+       },
+       {
+        "Field": [
+         273,
+         false
+        ]
+       },
+       {
+        "Field": [
+         274,
+         false
+        ]
+       },
+       {
+        "Field": [
+         275,
+         false
+        ]
+       },
+       {
+        "Field": [
+         336,
+         false
+        ]
+       },
+       {
+        "Field": [
+         276,
+         false
+        ]
+       },
+       {
+        "Field": [
+         277,
+         false
+        ]
+       },
+       {
+        "Field": [
+         282,
+         false
+        ]
+       },
+       {
+        "Field": [
+         283,
+         false
+        ]
+       },
+       {
+        "Field": [
+         284,
+         false
+        ]
+       },
+       {
+        "Field": [
+         286,
+         false
+        ]
+       },
+       {
+        "Field": [
+         59,
+         false
+        ]
+       },
+       {
+        "Field": [
+         432,
+         false
+        ]
+       },
+       {
+        "Field": [
+         126,
+         false
+        ]
+       },
+       {
+        "Field": [
+         110,
+         false
+        ]
+       },
+       {
+        "Field": [
+         18,
+         false
+        ]
+       },
+       {
+        "Field": [
+         287,
+         false
+        ]
+       },
+       {
+        "Field": [
+         37,
+         false
+        ]
+       },
+       {
+        "Field": [
+         299,
+         false
+        ]
+       },
+       {
+        "Field": [
+         288,
+         false
+        ]
+       },
+       {
+        "Field": [
+         289,
+         false
+        ]
+       },
+       {
+        "Field": [
+         346,
+         false
+        ]
+       },
+       {
+        "Field": [
+         290,
+         false
+        ]
+       },
+       {
+        "Field": [
+         387,
+         false
+        ]
+       },
+       {
+        "Field": [
+         58,
+         false
+        ]
+       },
+       {
+        "Field": [
+         354,
+         false
+        ]
+       },
+       {
+        "Field": [
+         355,
+         false
+        ]
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  "Y": {
+   "name": "MarketDataRequestReject",
+   "members": [
+    {
+     "Field": [
+      262,
+      true
+     ]
+    },
+    {
+     "Field": [
+      281,
+      false
+     ]
+    },
+    {
+     "Field": [
+      58,
+      false
+     ]
+    },
+    {
+     "Field": [
+      354,
+      false
+     ]
+    },
+    {
+     "Field": [
+      355,
+      false
+     ]
+    }
+   ]
+  },
+  "Z": {
+   "name": "QuoteCancel",
+   "members": [
+    {
+     "Field": [
+      131,
+      false
+     ]
+    },
+    {
+     "Field": [
+      117,
+      true
+     ]
+    },
+    {
+     "Field": [
+      298,
+      true
+     ]
+    },
+    {
+     "Field": [
+      301,
+      false
+     ]
+    },
+    {
+     "Field": [
+      336,
+      false
+     ]
+    },
+    {
+     "Group": [
+      295,
+      true,
+      [
+       {
+        "Field": [
+         55,
+         true
+        ]
+       },
+       {
+        "Field": [
+         65,
+         false
+        ]
+       },
+       {
+        "Field": [
+         48,
+         false
+        ]
+       },
+       {
+        "Field": [
+         22,
+         false
+        ]
+       },
+       {
+        "Field": [
+         167,
+         false
+        ]
+       },
+       {
+        "Field": [
+         200,
+         false
+        ]
+       },
+       {
+        "Field": [
+         205,
+         false
+        ]
+       },
+       {
+        "Field": [
+         201,
+         false
+        ]
+       },
+       {
+        "Field": [
+         202,
+         false
+        ]
+       },
+       {
+        "Field": [
+         206,
+         false
+        ]
+       },
+       {
+        "Field": [
+         231,
+         false
+        ]
+       },
+       {
+        "Field": [
+         223,
+         false
+        ]
+       },
+       {
+        "Field": [
+         207,
+         false
+        ]
+       },
+       {
+        "Field": [
+         106,
+         false
+        ]
+       },
+       {
+        "Field": [
+         348,
+         false
+        ]
+       },
+       {
+        "Field": [
+         349,
+         false
+        ]
+       },
+       {
+        "Field": [
+         107,
+         false
+        ]
+       },
+       {
+        "Field": [
+         350,
+         false
+        ]
+       },
+       {
+        "Field": [
+         351,
+         false
+        ]
+       },
+       {
+        "Field": [
+         311,
+         false
+        ]
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  "a": {
+   "name": "QuoteStatusRequest",
+   "members": [
+    {
+     "Field": [
+      117,
+      false
+     ]
+    },
+    {
+     "Field": [
+      55,
+      true
+     ]
+    },
+    {
+     "Field": [
+      65,
+      false
+     ]
+    },
+    {
+     "Field": [
+      48,
+      false
+     ]
+    },
+    {
+     "Field": [
+      22,
+      false
+     ]
+    },
+    {
+     "Field": [
+      167,
+      false
+     ]
+    },
+    {
+     "Field": [
+      200,
+      false
+     ]
+    },
+    {
+     "Field": [
+      205,
+      false
+     ]
+    },
+    {
+     "Field": [
+      201,
+      false
+     ]
+    },
+    {
+     "Field": [
+      202,
+      false
+     ]
+    },
+    {
+     "Field": [
+      206,
+      false
+     ]
+    },
+    {
+     "Field": [
+      231,
+      false
+     ]
+    },
+    {
+     "Field": [
+      223,
+      false
+     ]
+    },
+    {
+     "Field": [
+      207,
+      false
+     ]
+    },
+    {
+     "Field": [
+      106,
+      false
+     ]
+    },
+    {
+     "Field": [
+      348,
+      false
+     ]
+    },
+    {
+     "Field": [
+      349,
+      false
+     ]
+    },
+    {
+     "Field": [
+      107,
+      false
+     ]
+    },
+    {
+     "Field": [
+      350,
+      false
+     ]
+    },
+    {
+     "Field": [
+      351,
+      false
+     ]
+    },
+    {
+     "Field": [
+      54,
+      false
+     ]
+    },
+    {
+     "Field": [
+      336,
+      false
+     ]
+    }
+   ]
+  },
+  "b": {
+   "name": "QuoteAcknowledgement",
+   "members": [
+    {
+     "Field": [
+      131,
+      false
+     ]
+    },
+    {
+     "Field": [
+      117,
+      false
+     ]
+    },
+    {
+     "Field": [
+      297,
+      true
+     ]
+    },
+    {
+     "Field": [
+      300,
+      false
+     ]
+    },
+    {
+     "Field": [
+      301,
+      false
+     ]
+    },
+    {
+     "Field": [
+      336,
+      false
+     ]
+    },
+    {
+     "Field": [
+      58,
+      false
+     ]
+    },
+    {
+     "Group": [
+      296,
+      false,
+      [
+       {
+        "Field": [
+         302,
+         false
+        ]
+       },
+       {
+        "Field": [
+         311,
+         false
+        ]
+       },
+       {
+        "Field": [
+         312,
+         false
+        ]
+       },
+       {
+        "Field": [
+         309,
+         false
+        ]
+       },
+       {
+        "Field": [
+         305,
+         false
+        ]
+       },
+       {
+        "Field": [
+         310,
+         false
+        ]
+       },
+       {
+        "Field": [
+         313,
+         false
+        ]
+       },
+       {
+        "Field": [
+         314,
+         false
+        ]
+       },
+       {
+        "Field": [
+         315,
+         false
+        ]
+       },
+       {
+        "Field": [
+         316,
+         false
+        ]
+       },
+       {
+        "Field": [
+         317,
+         false
+        ]
+       },
+       {
+        "Field": [
+         436,
+         false
+        ]
+       },
+       {
+        "Field": [
+         435,
+         false
+        ]
+       },
+       {
+        "Field": [
+         308,
+         false
+        ]
+       },
+       {
+        "Field": [
+         306,
+         false
+        ]
+       },
+       {
+        "Field": [
+         362,
+         false
+        ]
+       },
+       {
+        "Field": [
+         363,
+         false
+        ]
+       },
+       {
+        "Field": [
+         307,
+         false
+        ]
+       },
+       {
+        "Field": [
+         364,
+         false
+        ]
+       },
+       {
+        "Field": [
+         365,
+         false
+        ]
+       },
+       {
+        "Field": [
+         304,
+         false
+        ]
+       },
+       {
+        "Group": [
+         295,
+         false,
+         [
+          {
+           "Field": [
+            299,
+            false
+           ]
+          },
+          {
+           "Field": [
+            55,
+            false
+           ]
+          },
+          {
+           "Field": [
+            65,
+            false
+           ]
+          },
+          {
+           "Field": [
+            48,
+            false
+           ]
+          },
+          {
+           "Field": [
+            22,
+            false
+           ]
+          },
+          {
+           "Field": [
+            167,
+            false
+           ]
+          },
+          {
+           "Field": [
+            200,
+            false
+           ]
+          },
+          {
+           "Field": [
+            205,
+            false
+           ]
+          },
+          {
+           "Field": [
+            201,
+            false
+           ]
+          },
+          {
+           "Field": [
+            202,
+            false
+           ]
+          },
+          {
+           "Field": [
+            206,
+            false
+           ]
+          },
+          {
+           "Field": [
+            231,
+            false
+           ]
+          },
+          {
+           "Field": [
+            223,
+            false
+           ]
+          },
+          {
+           "Field": [
+            207,
+            false
+           ]
+          },
+          {
+           "Field": [
+            106,
+            false
+           ]
+          },
+          {
+           "Field": [
+            348,
+            false
+           ]
+          },
+          {
+           "Field": [
+            349,
+            false
+           ]
+          },
+          {
+           "Field": [
+            107,
+            false
+           ]
+          },
+          {
+           "Field": [
+            350,
+            false
+           ]
+          },
+          {
+           "Field": [
+            351,
+            false
+           ]
+          },
+          {
+           "Field": [
+            368,
+            false
+           ]
+          }
+         ]
+        ]
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  "c": {
+   "name": "SecurityDefinitionRequest",
+   "members": [
+    {
+     "Field": [
+      320,
+      true
+     ]
+    },
+    {
+     "Field": [
+      321,
+      true
+     ]
+    },
+    {
+     "Field": [
+      55,
+      false
+     ]
+    },
+    {
+     "Field": [
+      65,
+      false
+     ]
+    },
+    {
+     "Field": [
+      48,
+      false
+     ]
+    },
+    {
+     "Field": [
+      22,
+      false
+     ]
+    },
+    {
+     "Field": [
+      167,
+      false
+     ]
+    },
+    {
+     "Field": [
+      200,
+      false
+     ]
+    },
+    {
+     "Field": [
+      205,
+      false
+     ]
+    },
+    {
+     "Field": [
+      201,
+      false
+     ]
+    },
+    {
+     "Field": [
+      202,
+      false
+     ]
+    },
+    {
+     "Field": [
+      206,
+      false
+     ]
+    },
+    {
+     "Field": [
+      231,
+      false
+     ]
+    },
+    {
+     "Field": [
+      223,
+      false
+     ]
+    },
+    {
+     "Field": [
+      207,
+      false
+     ]
+    },
+    {
+     "Field": [
+      106,
+      false
+     ]
+    },
+    {
+     "Field": [
+      348,
+      false
+     ]
+    },
+    {
+     "Field": [
+      349,
+      false
+     ]
+    },
+    {
+     "Field": [
+      107,
+      false
+     ]
+    },
+    {
+     "Field": [
+      350,
+      false
+     ]
+    },
+    {
+     "Field": [
+      351,
+      false
+     ]
+    },
+    {
+     "Field": [
+      15,
+      false
+     ]
+    },
+    {
+     "Field": [
+      58,
+      false
+     ]
+    },
+    {
+     "Field": [
+      354,
+      false
+     ]
+    },
+    {
+     "Field": [
+      355,
+      false
+     ]
+    },
+    {
+     "Field": [
+      336,
+      false
+     ]
+    },
+    {
+     "Group": [
+      146,
+      false,
+      [
+       {
+        "Field": [
+         311,
+         false
+        ]
+       },
+       {
+        "Field": [
+         312,
+         false
+        ]
+       },
+       {
+        "Field": [
+         309,
+         false
+        ]
+       },
+       {
+        "Field": [
+         305,
+         false
+        ]
+       },
+       {
+        "Field": [
+         310,
+         false
+        ]
+       },
+       {
+        "Field": [
+         313,
+         false
+        ]
+       },
+       {
+        "Field": [
+         314,
+         false
+        ]
+       },
+       {
+        "Field": [
+         315,
+         false
+        ]
+       },
+       {
+        "Field": [
+         316,
+         false
+        ]
+       },
+       {
+        "Field": [
+         317,
+         false
+        ]
+       },
+       {
+        "Field": [
+         436,
+         false
+        ]
+       },
+       {
+        "Field": [
+         435,
+         false
+        ]
+       },
+       {
+        "Field": [
+         308,
+         false
+        ]
+       },
+       {
+        "Field": [
+         306,
+         false
+        ]
+       },
+       {
+        "Field": [
+         362,
+         false
+        ]
+       },
+       {
+        "Field": [
+         363,
+         false
+        ]
+       },
+       {
+        "Field": [
+         307,
+         false
+        ]
+       },
+       {
+        "Field": [
+         364,
+         false
+        ]
+       },
+       {
+        "Field": [
+         365,
+         false
+        ]
+       },
+       {
+        "Field": [
+         319,
+         false
+        ]
+       },
+       {
+        "Field": [
+         54,
+         false
+        ]
+       },
+       {
+        "Field": [
+         318,
+         false
+        ]
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  "d": {
+   "name": "SecurityDefinition",
+   "members": [
+    {
+     "Field": [
+      320,
+      true
+     ]
+    },
+    {
+     "Field": [
+      322,
+      true
+     ]
+    },
+    {
+     "Field": [
+      323,
+      false
+     ]
+    },
+    {
+     "Field": [
+      393,
+      true
+     ]
+    },
+    {
+     "Field": [
+      55,
+      false
+     ]
+    },
+    {
+     "Field": [
+      65,
+      false
+     ]
+    },
+    {
+     "Field": [
+      48,
+      false
+     ]
+    },
+    {
+     "Field": [
+      22,
+      false
+     ]
+    },
+    {
+     "Field": [
+      167,
+      false
+     ]
+    },
+    {
+     "Field": [
+      200,
+      false
+     ]
+    },
+    {
+     "Field": [
+      205,
+      false
+     ]
+    },
+    {
+     "Field": [
+      201,
+      false
+     ]
+    },
+    {
+     "Field": [
+      202,
+      false
+     ]
+    },
+    {
+     "Field": [
+      206,
+      false
+     ]
+    },
+    {
+     "Field": [
+      231,
+      false
+     ]
+    },
+    {
+     "Field": [
+      223,
+      false
+     ]
+    },
+    {
+     "Field": [
+      207,
+      false
+     ]
+    },
+    {
+     "Field": [
+      106,
+      false
+     ]
+    },
+    {
+     "Field": [
+      348,
+      false
+     ]
+    },
+    {
+     "Field": [
+      349,
+      false
+     ]
+    },
+    {
+     "Field": [
+      107,
+      false
+     ]
+    },
+    {
+     "Field": [
+      350,
+      false
+     ]
+    },
+    {
+     "Field": [
+      351,
+      false
+     ]
+    },
+    {
+     "Field": [
+      15,
+      false
+     ]
+    },
+    {
+     "Field": [
+      336,
+      false
+     ]
+    },
+    {
+     "Field": [
+      58,
+      false
+     ]
+    },
+    {
+     "Field": [
+      354,
+      false
+     ]
+    },
+    {
+     "Field": [
+      355,
+      false
+     ]
+    },
+    {
+     "Group": [
+      146,
+      false,
+      [
+       {
+        "Field": [
+         311,
+         false
+        ]
+       },
+       {
+        "Field": [
+         312,
+         false
+        ]
+       },
+       {
+        "Field": [
+         309,
+         false
+        ]
+       },
+       {
+        "Field": [
+         305,
+         false
+        ]
+       },
+       {
+        "Field": [
+         310,
+         false
+        ]
+       },
+       {
+        "Field": [
+         313,
+         false
+        ]
+       },
+       {
+        "Field": [
+         314,
+         false
+        ]
+       },
+       {
+        "Field": [
+         315,
+         false
+        ]
+       },
+       {
+        "Field": [
+         316,
+         false
+        ]
+       },
+       {
+        "Field": [
+         317,
+         false
+        ]
+       },
+       {
+        "Field": [
+         436,
+         false
+        ]
+       },
+       {
+        "Field": [
+         435,
+         false
+        ]
+       },
+       {
+        "Field": [
+         308,
+         false
+        ]
+       },
+       {
+        "Field": [
+         306,
+         false
+        ]
+       },
+       {
+        "Field": [
+         362,
+         false
+        ]
+       },
+       {
+        "Field": [
+         363,
+         false
+        ]
+       },
+       {
+        "Field": [
+         307,
+         false
+        ]
+       },
+       {
+        "Field": [
+         364,
+         false
+        ]
+       },
+       {
+        "Field": [
+         365,
+         false
+        ]
+       },
+       {
+        "Field": [
+         319,
+         false
+        ]
+       },
+       {
+        "Field": [
+         54,
+         false
+        ]
+       },
+       {
+        "Field": [
+         318,
+         false
+        ]
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  "e": {
+   "name": "SecurityStatusRequest",
+   "members": [
+    {
+     "Field": [
+      324,
+      true
+     ]
+    },
+    {
+     "Field": [
+      55,
+      true
+     ]
+    },
+    {
+     "Field": [
+      65,
+      false
+     ]
+    },
+    {
+     "Field": [
+      48,
+      false
+     ]
+    },
+    {
+     "Field": [
+      22,
+      false
+     ]
+    },
+    {
+     "Field": [
+      167,
+      false
+     ]
+    },
+    {
+     "Field": [
+      200,
+      false
+     ]
+    },
+    {
+     "Field": [
+      205,
+      false
+     ]
+    },
+    {
+     "Field": [
+      201,
+      false
+     ]
+    },
+    {
+     "Field": [
+      202,
+      false
+     ]
+    },
+    {
+     "Field": [
+      206,
+      false
+     ]
+    },
+    {
+     "Field": [
+      231,
+      false
+     ]
+    },
+    {
+     "Field": [
+      223,
+      false
+     ]
+    },
+    {
+     "Field": [
+      207,
+      false
+     ]
+    },
+    {
+     "Field": [
+      106,
+      false
+     ]
+    },
+    {
+     "Field": [
+      348,
+      false
+     ]
+    },
+    {
+     "Field": [
+      349,
+      false
+     ]
+    },
+    {
+     "Field": [
+      107,
+      false
+     ]
+    },
+    {
+     "Field": [
+      350,
+      false
+     ]
+    },
+    {
+     "Field": [
+      351,
+      false
+     ]
+    },
+    {
+     "Field": [
+      15,
+      false
+     ]
+    },
+    {
+     "Field": [
+      263,
+      true
+     ]
+    },
+    {
+     "Field": [
+      336,
+      false
+     ]
+    }
+   ]
+  },
+  "f": {
+   "name": "SecurityStatus",
+   "members": [
+    {
+     "Field": [
+      324,
+      false
+     ]
+    },
+    {
+     "Field": [
+      55,
+      true
+     ]
+    },
+    {
+     "Field": [
+      65,
+      false
+     ]
+    },
+    {
+     "Field": [
+      48,
+      false
+     ]
+    },
+    {
+     "Field": [
+      22,
+      false
+     ]
+    },
+    {
+     "Field": [
+      167,
+      false
+     ]
+    },
+    {
+     "Field": [
+      200,
+      false
+     ]
+    },
+    {
+     "Field": [
+      205,
+      false
+     ]
+    },
+    {
+     "Field": [
+      201,
+      false
+     ]
+    },
+    {
+     "Field": [
+      202,
+      false
+     ]
+    },
+    {
+     "Field": [
+      206,
+      false
+     ]
+    },
+    {
+     "Field": [
+      231,
+      false
+     ]
+    },
+    {
+     "Field": [
+      223,
+      false
+     ]
+    },
+    {
+     "Field": [
+      207,
+      false
+     ]
+    },
+    {
+     "Field": [
+      106,
+      false
+     ]
+    },
+    {
+     "Field": [
+      348,
+      false
+     ]
+    },
+    {
+     "Field": [
+      349,
+      false
+     ]
+    },
+    {
+     "Field": [
+      107,
+      false
+     ]
+    },
+    {
+     "Field": [
+      350,
+      false
+     ]
+    },
+    {
+     "Field": [
+      351,
+      false
+     ]
+    },
+    {
+     "Field": [
+      15,
+      false
+     ]
+    },
+    {
+     "Field": [
+      336,
+      false
+     ]
+    },
+    {
+     "Field": [
+      325,
+      false
+     ]
+    },
+    {
+     "Field": [
+      326,
+      false
+     ]
+    },
+    {
+     "Field": [
+      291,
+      false
+     ]
+    },
+    {
+     "Field": [
+      292,
+      false
+     ]
+    },
+    {
+     "Field": [
+      327,
+      false
+     ]
+    },
+    {
+     "Field": [
+      328,
+      false
+     ]
+    },
+    {
+     "Field": [
+      329,
+      false
+     ]
+    },
+    {
+     "Field": [
+      330,
+      false
+     ]
+    },
+    {
+     "Field": [
+      331,
+      false
+     ]
+    },
+    {
+     "Field": [
+      332,
+      false
+     ]
+    },
+    {
+     "Field": [
+      333,
+      false
+     ]
+    },
+    {
+     "Field": [
+      31,
+      false
+     ]
+    },
+    {
+     "Field": [
+      60,
+      false
+     ]
+    },
+    {
+     "Field": [
+      334,
+      false
+     ]
+    }
+   ]
+  },
+  "g": {
+   "name": "TradingSessionStatusRequest",
+   "members": [
+    {
+     "Field": [
+      335,
+      true
+     ]
+    },
+    {
+     "Field": [
+      336,
+      false
+     ]
+    },
+    {
+     "Field": [
+      338,
+      false
+     ]
+    },
+    {
+     "Field": [
+      339,
+      false
+     ]
+    },
+    {
+     "Field": [
+      263,
+      true
+     ]
+    }
+   ]
+  },
+  "h": {
+   "name": "TradingSessionStatus",
+   "members": [
+    {
+     "Field": [
+      335,
+      false
+     ]
+    },
+    {
+     "Field": [
+      336,
+      true
+     ]
+    },
+    {
+     "Field": [
+      338,
+      false
+     ]
+    },
+    {
+     "Field": [
+      339,
+      false
+     ]
+    },
+    {
+     "Field": [
+      325,
+      false
+     ]
+    },
+    {
+     "Field": [
+      340,
+      true
+     ]
+    },
+    {
+     "Field": [
+      341,
+      false
+     ]
+    },
+    {
+     "Field": [
+      342,
+      false
+     ]
+    },
+    {
+     "Field": [
+      343,
+      false
+     ]
+    },
+    {
+     "Field": [
+      344,
+      false
+     ]
+    },
+    {
+     "Field": [
+      345,
+      false
+     ]
+    },
+    {
+     "Field": [
+      387,
+      false
+     ]
+    },
+    {
+     "Field": [
+      58,
+      false
+     ]
+    },
+    {
+     "Field": [
+      354,
+      false
+     ]
+    },
+    {
+     "Field": [
+      355,
+      false
+     ]
+    }
+   ]
+  },
+  "i": {
+   "name": "MassQuote",
+   "members": [
+    {
+     "Field": [
+      131,
+      false
+     ]
+    },
+    {
+     "Field": [
+      117,
+      true
+     ]
+    },
+    {
+     "Field": [
+      301,
+      false
+     ]
+    },
+    {
+     "Field": [
+      293,
+      false
+     ]
+    },
+    {
+     "Field": [
+      294,
+      false
+     ]
+    },
+    {
+     "Group": [
+      296,
+      true,
+      [
+       {
+        "Field": [
+         302,
+         true
+        ]
+       },
+       {
+        "Field": [
+         311,
+         true
+        ]
+       },
+       {
+        "Field": [
+         312,
+         false
+        ]
+       },
+       {
+        "Field": [
+         309,
+         false
+        ]
+       },
+       {
+        "Field": [
+         305,
+         false
+        ]
+       },
+       {
+        "Field": [
+         310,
+         false
+        ]
+       },
+       {
+        "Field": [
+         313,
+         false
+        ]
+       },
+       {
+        "Field": [
+         314,
+         false
+        ]
+       },
+       {
+        "Field": [
+         315,
+         false
+        ]
+       },
+       {
+        "Field": [
+         316,
+         false
+        ]
+       },
+       {
+        "Field": [
+         317,
+         false
+        ]
+       },
+       {
+        "Field": [
+         436,
+         false
+        ]
+       },
+       {
+        "Field": [
+         435,
+         false
+        ]
+       },
+       {
+        "Field": [
+         308,
+         false
+        ]
+       },
+       {
+        "Field": [
+         306,
+         false
+        ]
+       },
+       {
+        "Field": [
+         362,
+         false
+        ]
+       },
+       {
+        "Field": [
+         363,
+         false
+        ]
+       },
+       {
+        "Field": [
+         307,
+         false
+        ]
+       },
+       {
+        "Field": [
+         364,
+         false
+        ]
+       },
+       {
+        "Field": [
+         365,
+         false
+        ]
+       },
+       {
+        "Field": [
+         367,
+         false
+        ]
+       },
+       {
+        "Field": [
+         304,
+         true
+        ]
+       },
+       {
+        "Group": [
+         295,
+         true,
+         [
+          {
+           "Field": [
+            299,
+            true
+           ]
+          },
+          {
+           "Field": [
+            55,
+            false
+           ]
+          },
+          {
+           "Field": [
+            65,
+            false
+           ]
+          },
+          {
+           "Field": [
+            48,
+            false
+           ]
+          },
+          {
+           "Field": [
+            22,
+            false
+           ]
+          },
+          {
+           "Field": [
+            167,
+            false
+           ]
+          },
+          {
+           "Field": [
+            200,
+            false
+           ]
+          },
+          {
+           "Field": [
+            205,
+            false
+           ]
+          },
+          {
+           "Field": [
+            201,
+            false
+           ]
+          },
+          {
+           "Field": [
+            202,
+            false
+           ]
+          },
+          {
+           "Field": [
+            206,
+            false
+           ]
+          },
+          {
+           "Field": [
+            231,
+            false
+           ]
+          },
+          {
+           "Field": [
+            223,
+            false
+           ]
+          },
+          {
+           "Field": [
+            207,
+            false
+           ]
+          },
+          {
+           "Field": [
+            106,
+            false
+           ]
+          },
+          {
+           "Field": [
+            348,
+            false
+           ]
+          },
+          {
+           "Field": [
+            349,
+            false
+           ]
+          },
+          {
+           "Field": [
+            107,
+            false
+           ]
+          },
+          {
+           "Field": [
+            350,
+            false
+           ]
+          },
+          {
+           "Field": [
+            351,
+            false
+           ]
+          },
+          {
+           "Field": [
+            132,
+            false
+           ]
+          },
+          {
+           "Field": [
+            133,
+            false
+           ]
+          },
+          {
+           "Field": [
+            134,
+            false
+           ]
+          },
+          {
+           "Field": [
+            135,
+            false
+           ]
+          },
+          {
+           "Field": [
+            62,
+            false
+           ]
+          },
+          {
+           "Field": [
+            188,
+            false
+           ]
+          },
+          {
+           "Field": [
+            190,
+            false
+           ]
+          },
+          {
+           "Field": [
+            189,
+            false
+           ]
+          },
+          {
+           "Field": [
+            191,
+            false
+           ]
+          },
+          {
+           "Field": [
+            60,
+            false
+           ]
+          },
+          {
+           "Field": [
+            336,
+            false
+           ]
+          },
+          {
+           "Field": [
+            64,
+            false
+           ]
+          },
+          {
+           "Field": [
+            40,
+            false
+           ]
+          },
+          {
+           "Field": [
+            193,
+            false
+           ]
+          },
+          {
+           "Field": [
+            192,
+            false
+           ]
+          },
+          {
+           "Field": [
+            15,
+            false
+           ]
+          }
+         ]
+        ]
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  "j": {
+   "name": "BusinessMessageReject",
+   "members": [
+    {
+     "Field": [
+      45,
+      false
+     ]
+    },
+    {
+     "Field": [
+      372,
+      true
+     ]
+    },
+    {
+     "Field": [
+      379,
+      false
+     ]
+    },
+    {
+     "Field": [
+      380,
+      true
+     ]
+    },
+    {
+     "Field": [
+      58,
+      false
+     ]
+    },
+    {
+     "Field": [
+      354,
+      false
+     ]
+    },
+    {
+     "Field": [
+      355,
+      false
+     ]
+    }
+   ]
+  },
+  "k": {
+   "name": "BidRequest",
+   "members": [
+    {
+     "Field": [
+      390,
+      false
+     ]
+    },
+    {
+     "Field": [
+      391,
+      true
+     ]
+    },
+    {
+     "Field": [
+      374,
+      true
+     ]
+    },
+    {
+     "Field": [
+      392,
+      false
+     ]
+    },
+    {
+     "Field": [
+      393,
+      true
+     ]
+    },
+    {
+     "Field": [
+      394,
+      true
+     ]
+    },
+    {
+     "Field": [
+      395,
+      false
+     ]
+    },
+    {
+     "Field": [
+      15,
+      false
+     ]
+    },
+    {
+     "Field": [
+      396,
+      false
+     ]
+    },
+    {
+     "Field": [
+      397,
+      false
+     ]
+    },
+    {
+     "Group": [
+      398,
+      false,
+      [
+       {
+        "Field": [
+         399,
+         false
+        ]
+       },
+       {
+        "Field": [
+         400,
+         false
+        ]
+       },
+       {
+        "Field": [
+         401,
+         false
+        ]
+       },
+       {
+        "Field": [
+         404,
+         false
+        ]
+       },
+       {
+        "Field": [
+         441,
+         false
+        ]
+       },
+       {
+        "Field": [
+         402,
+         false
+        ]
+       },
+       {
+        "Field": [
+         403,
+         false
+        ]
+       },
+       {
+        "Field": [
+         405,
+         false
+        ]
+       },
+       {
+        "Field": [
+         406,
+         false
+        ]
+       },
+       {
+        "Field": [
+         407,
+         false
+        ]
+       },
+       {
+        "Field": [
+         408,
+         false
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "Group": [
+      420,
+      false,
+      [
+       {
+        "Field": [
+         66,
+         false
+        ]
+       },
+       {
+        "Field": [
+         54,
+         false
+        ]
+       },
+       {
+        "Field": [
+         336,
+         false
+        ]
+       },
+       {
+        "Field": [
+         430,
+         false
+        ]
+       },
+       {
+        "Field": [
+         63,
+         false
+        ]
+       },
+       {
+        "Field": [
+         64,
+         false
+        ]
+       },
+       {
+        "Field": [
+         1,
+         false
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "Field": [
+      409,
+      false
+     ]
+    },
+    {
+     "Field": [
+      410,
+      false
+     ]
+    },
+    {
+     "Field": [
+      411,
+      false
+     ]
+    },
+    {
+     "Field": [
+      412,
+      false
+     ]
+    },
+    {
+     "Field": [
+      413,
+      false
+     ]
+    },
+    {
+     "Field": [
+      414,
+      false
+     ]
+    },
+    {
+     "Field": [
+      415,
+      false
+     ]
+    },
+    {
+     "Field": [
+      416,
+      false
+     ]
+    },
+    {
+     "Field": [
+      121,
+      false
+     ]
+    },
+    {
+     "Field": [
+      417,
+      false
+     ]
+    },
+    {
+     "Field": [
+      75,
+      false
+     ]
+    },
+    {
+     "Field": [
+      418,
+      true
+     ]
+    },
+    {
+     "Field": [
+      419,
+      true
+     ]
+    },
+    {
+     "Field": [
+      443,
+      false
+     ]
+    },
+    {
+     "Field": [
+      58,
+      false
+     ]
+    },
+    {
+     "Field": [
+      354,
+      false
+     ]
+    },
+    {
+     "Field": [
+      355,
+      false
+     ]
+    }
+   ]
+  },
+  "l": {
+   "name": "BidResponse",
+   "members": [
+    {
+     "Field": [
+      390,
+      false
+     ]
+    },
+    {
+     "Field": [
+      391,
+      false
+     ]
+    },
+    {
+     "Group": [
+      420,
+      true,
+      [
+       {
+        "Field": [
+         12,
+         true
+        ]
+       },
+       {
+        "Field": [
+         13,
+         true
+        ]
+       },
+       {
+        "Field": [
+         66,
+         false
+        ]
+       },
+       {
+        "Field": [
+         421,
+         false
+        ]
+       },
+       {
+        "Field": [
+         54,
+         false
+        ]
+       },
+       {
+        "Field": [
+         44,
+         false
+        ]
+       },
+       {
+        "Field": [
+         423,
+         false
+        ]
+       },
+       {
+        "Field": [
+         406,
+         false
+        ]
+       },
+       {
+        "Field": [
+         430,
+         false
+        ]
+       },
+       {
+        "Field": [
+         63,
+         false
+        ]
+       },
+       {
+        "Field": [
+         64,
+         false
+        ]
+       },
+       {
+        "Field": [
+         336,
+         false
+        ]
+       },
+       {
+        "Field": [
+         58,
+         false
+        ]
+       },
+       {
+        "Field": [
+         354,
+         false
+        ]
+       },
+       {
+        "Field": [
+         355,
+         false
+        ]
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  "m": {
+   "name": "ListStrikePrice",
+   "members": [
+    {
+     "Field": [
+      66,
+      true
+     ]
+    },
+    {
+     "Field": [
+      422,
+      true
+     ]
+    },
+    {
+     "Group": [
+      428,
+      true,
+      [
+       {
+        "Field": [
+         55,
+         true
+        ]
+       },
+       {
+        "Field": [
+         65,
+         false
+        ]
+       },
+       {
+        "Field": [
+         48,
+         false
+        ]
+       },
+       {
+        "Field": [
+         22,
+         false
+        ]
+       },
+       {
+        "Field": [
+         167,
+         false
+        ]
+       },
+       {
+        "Field": [
+         200,
+         false
+        ]
+       },
+       {
+        "Field": [
+         205,
+         false
+        ]
+       },
+       {
+        "Field": [
+         201,
+         false
+        ]
+       },
+       {
+        "Field": [
+         202,
+         false
+        ]
+       },
+       {
+        "Field": [
+         206,
+         false
+        ]
+       },
+       {
+        "Field": [
+         231,
+         false
+        ]
+       },
+       {
+        "Field": [
+         223,
+         false
+        ]
+       },
+       {
+        "Field": [
+         207,
+         false
+        ]
+       },
+       {
+        "Field": [
+         106,
+         false
+        ]
+       },
+       {
+        "Field": [
+         348,
+         false
+        ]
+       },
+       {
+        "Field": [
+         349,
+         false
+        ]
+       },
+       {
+        "Field": [
+         107,
+         false
+        ]
+       },
+       {
+        "Field": [
+         350,
+         false
+        ]
+       },
+       {
+        "Field": [
+         351,
+         false
+        ]
+       },
+       {
+        "Field": [
+         140,
+         false
+        ]
+       },
+       {
+        "Field": [
+         11,
+         false
+        ]
+       },
+       {
+        "Field": [
+         54,
+         false
+        ]
+       },
+       {
+        "Field": [
+         44,
+         true
+        ]
+       },
+       {
+        "Field": [
+         15,
+         false
+        ]
+       },
+       {
+        "Field": [
+         58,
+         false
+        ]
+       },
+       {
+        "Field": [
+         354,
+         false
+        ]
+       },
+       {
+        "Field": [
+         355,
+         false
+        ]
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ },
+ "lengths": {
+  "90": 91,
+  "93": 89,
+  "95": 96,
+  "212": 213,
+  "348": 349,
+  "350": 351,
+  "352": 353,
+  "354": 355,
+  "356": 357,
+  "358": 359,
+  "360": 361,
+  "362": 363,
+  "364": 365,
+  "445": 446
+ },
+ "components": {},
+ "header": [
+  {
+   "Field": [
+    8,
+    true
+   ]
+  },
+  {
+   "Field": [
+    9,
+    true
+   ]
+  },
+  {
+   "Field": [
+    35,
+    true
+   ]
+  },
+  {
+   "Field": [
+    49,
+    true
+   ]
+  },
+  {
+   "Field": [
+    56,
+    true
+   ]
+  },
+  {
+   "Field": [
+    115,
+    false
+   ]
+  },
+  {
+   "Field": [
+    128,
+    false
+   ]
+  },
+  {
+   "Field": [
+    90,
+    false
+   ]
+  },
+  {
+   "Field": [
+    91,
+    false
+   ]
+  },
+  {
+   "Field": [
+    34,
+    true
+   ]
+  },
+  {
+   "Field": [
+    50,
+    false
+   ]
+  },
+  {
+   "Field": [
+    142,
+    false
+   ]
+  },
+  {
+   "Field": [
+    57,
+    false
+   ]
+  },
+  {
+   "Field": [
+    143,
+    false
+   ]
+  },
+  {
+   "Field": [
+    116,
+    false
+   ]
+  },
+  {
+   "Field": [
+    144,
+    false
+   ]
+  },
+  {
+   "Field": [
+    129,
+    false
+   ]
+  },
+  {
+   "Field": [
+    145,
+    false
+   ]
+  },
+  {
+   "Field": [
+    43,
+    false
+   ]
+  },
+  {
+   "Field": [
+    97,
+    false
+   ]
+  },
+  {
+   "Field": [
+    52,
+    true
+   ]
+  },
+  {
+   "Field": [
+    122,
+    false
+   ]
+  },
+  {
+   "Field": [
+    212,
+    false
+   ]
+  },
+  {
+   "Field": [
+    213,
+    false
+   ]
+  },
+  {
+   "Field": [
+    347,
+    false
+   ]
+  },
+  {
+   "Field": [
+    369,
+    false
+   ]
+  },
+  {
+   "Field": [
+    370,
+    false
+   ]
+  }
+ ],
+ "trailer": [
+  {
+   "Field": [
+    93,
+    false
+   ]
+  },
+  {
+   "Field": [
+    89,
+    false
+   ]
+  },
+  {
+   "Field": [
+    10,
+    true
+   ]
+  }
+ ]
+}

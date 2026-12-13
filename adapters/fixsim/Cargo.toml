@@ -1,0 +1,16 @@
+[package]
+name = "fixreagent-fixsim"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+[workspace]
+
+[dependencies]
+fixreagent = { path = "../.." }
+fix-session = { path = "../../../fixsim/crates/fix-session" }
+
+[dev-dependencies]
+fix-codec = { path = "../../../fixsim/crates/fix-codec" }
+tempfile = "3"
+serde_json = "1"

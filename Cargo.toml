@@ -1,0 +1,23 @@
+[package]
+name = "fixreagent"
+version = "0.1.0"
+edition = "2024"
+description = "Independent FIX 4.2, 4.3 and 4.4 message and session diagnostics"
+repository = "https://github.com/breakbadsp/FIXReagent"
+exclude = ["/verification","/tools","/adapters"]
+
+[dependencies]
+roxmltree = "0.21"
+sha2 = "0.10"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+base64 = "0.22"
+chrono = { version = "0.4", default-features = false, features = ["std"] }
+
+[lints.rust]
+unsafe_code = "forbid"
+
+[workspace]
+members = ["cli", "ffi"]
+default-members = [".", "cli", "ffi"]
+resolver = "3"
