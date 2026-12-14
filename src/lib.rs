@@ -1,16 +1,36 @@
 //! Independent diagnostics for FIX 4.2, 4.3 and 4.4.
 //!
 //! ```
-//! use fixreagent::{Capture, Input, Outcome, Profile, Version};
+//! use fixreagent::{
+//!     Capture, CompareOptions, ConnectionId, Event, EventId, EventKind, Flow, Input, Outcome,
+//!     Profile, RecordedMessage, Version, compare,
+//! };
 //!
 //! let profile = Profile::standard(Version::Fix44);
-//! let input = Input::text(b"35=D|54=Z|38=ABC|", b"|", Capture::Unknown);
-//! let result = profile.validate(input);
-//! let errors: Vec<_> = result.findings.iter()
+//! let original = profile.validate(Input::text(b"35=D|54=Z|38=ABC|", b"|", Capture::Unknown));
+//! let corrected = profile.validate(Input::text(b"35=D|54=1|38=100|", b"|", Capture::Unknown));
+//! let errors: Vec<_> = original.findings.iter()
 //!     .filter(|f| f.outcome == Outcome::Fail)
 //!     .map(|f| f.rule.as_str())
 //!     .collect();
 //! assert_eq!(errors, ["field.enum", "field.type"]);
+//!
+//! let differences = compare(&original, &corrected, &CompareOptions::default());
+//! assert_eq!(differences.len(), 2);
+//!
+//! let events = [Event {
+//!     id: EventId(1),
+//!     session: "demo".into(),
+//!     connection: ConnectionId(1),
+//!     elapsed_ms: 0,
+//!     kind: EventKind::Message(RecordedMessage::wire(Flow::Sent, b"35=0\x01".to_vec())),
+//! }];
+//! let replay = profile.analyze(events.iter(), 1000).unwrap();
+//! let mut live = profile.analyzer();
+//! for event in &events {
+//!     live.push(event).unwrap();
+//! }
+//! assert_eq!(live.finish(1000).unwrap(), replay);
 //! ```
 mod compare;
 mod conformance;

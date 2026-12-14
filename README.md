@@ -33,9 +33,8 @@ violation or difference, and 2 an inconclusive result or tool error.
 
 ## Use the library
 
-Run `cargo doc -p fixreagent --no-deps --open` for the API and a runnable
-example. See the [client examples](docs/design.md#rust-library-contract)
-for comparison and incremental analysis. The optional [FIXTester adapter](adapters/fixtester/src/lib.rs)
+Run `cargo doc -p fixreagent --no-deps --open` for the API and runnable
+validation, comparison, and incremental analysis examples. The optional [FIXTester adapter](adapters/fixtester/src/lib.rs)
 and [FIXSim adapter](adapters/fixsim/src/lib.rs) build separately.
 
 ## Test a counterparty
