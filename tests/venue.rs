@@ -82,3 +82,19 @@ fn derived_profile_keeps_other_definitions() {
     assert!(venue.field(9001).is_some());
     assert!(base.field(9001).is_none());
 }
+
+#[test]
+fn quickfix_rejects_dtd_and_external_xml_resources() {
+    let internal_dtd = format!(
+        "<!DOCTYPE fix [<!ENTITY desk \"Desk\">]>{}",
+        VENUE.replace("name=\"Desk\"", "name=\"&desk;\"")
+    );
+    let external_entity =
+        format!("<!DOCTYPE fix [<!ENTITY ext SYSTEM \"file:///etc/passwd\">]>{VENUE}");
+    for xml in [internal_dtd, external_entity] {
+        assert!(
+            Profile::quickfix(Version::Fix44, &xml).is_err(),
+            "DTD or external XML entity must be rejected"
+        );
+    }
+}

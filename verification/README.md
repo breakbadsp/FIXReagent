@@ -44,7 +44,7 @@ for the field definitions and version differences.
 | `input.delimiter`, `field.masked`, `session.write` | Use caller-supplied capture evidence. These checks cannot prove a peer violation. | None |
 | `time.deviation` | Compare a reliable UTC timestamp with the local tolerance. | None |
 | `session.identity`, `session.logon`, `session.logout`, `session.reject` | Compare peer IDs, matching messages and Reject references with the observed history. | None |
-| `session.test_request` | Match the FIX reply and apply the profile deadline. See the [verdict table](../docs/requirements.md#example-to-test-the-requirements). | `TestRequestEndsOnlyByReply`, `NoFalseHeartbeatTimeout` |
+| `session.test_request` | Match the FIX reply and apply the profile deadline. See `deadlines_and_capture_evidence` in [session tests](../tests/session.rs). | `TestRequestEndsOnlyByReply`, `NoFalseHeartbeatTimeout` |
 | `sequence.gap`, `sequence.repeat`, `sequence.resend`, `sequence.recovery` | Compare per-direction ranges and report observations. | `GapIsCurrent` covers the receiver's gap, which an observer cannot inspect directly. |
 | `sequence.reset` | Reject non-advancing resets and retain the gap. | `RejectedResetDoesNotJump` |
 
@@ -124,16 +124,18 @@ The module, configuration and runner are identical in
 [FIXTester at b6deb07](https://github.com/breakbadsp/FIXTester/tree/b6deb07d33348d1b5ce25f5f6afaa37d4c58a426/verification/session-recovery)
 and [FIXSim at 7048468](https://github.com/breakbadsp/fixsim/tree/7048468e8ed07129023d8b61f9a616b9aa896e14/verification/session-recovery).
 The Rust session implementations differ. Both projects still run their own
-copies. Follow the [consumer migration plan](../docs/design.md#phase-3-passive-integration)
+copies. Follow the [consumer migration plan](../docs/design.md#consumer-migration)
 before removing either copy.
 
 - The [Rust recovery tests](https://github.com/breakbadsp/FIXTester/blob/b6deb07d33348d1b5ce25f5f6afaa37d4c58a426/crates/fix-session/tests/session.rs#L842)
   check sequence jumps across reconnects. The [Heartbeat test](https://github.com/breakbadsp/FIXTester/blob/b6deb07d33348d1b5ce25f5f6afaa37d4c58a426/crates/fix-session/tests/session.rs#L567)
   checks that a reply at sequence 3 can answer a probe while the receiver
   still expects 2. An external observer cannot read this internal counter.
-- [Seeded simulation, wire fuzzing and QuickFIX/J tests](../docs/requirements.md#r1-make-the-existing-checks-easy-to-review-and-reproduce)
-  exercise implementations. The SQLite send durability model stays in
-  FIXTester because it depends on local storage behavior.
+- [Seeded simulation](https://github.com/breakbadsp/FIXTester/blob/b6deb07d33348d1b5ce25f5f6afaa37d4c58a426/crates/fix-sim/tests/seeds.rs),
+  [wire fuzzing](https://github.com/breakbadsp/FIXTester/blob/b6deb07d33348d1b5ce25f5f6afaa37d4c58a426/tools/fuzz-wire.sh),
+  and [QuickFIX/J interoperability tests](https://github.com/breakbadsp/fixsim/blob/7048468e8ed07129023d8b61f9a616b9aa896e14/crates/fixsim-engine/tests/quickfix.rs)
+  exercise implementations. [SendDurability](https://github.com/breakbadsp/FIXTester/blob/b6deb07d33348d1b5ce25f5f6afaa37d4c58a426/verification/send-durability/SendDurability.tla)
+  stays in FIXTester because it depends on local storage behavior.
 
 ## Check counterparty scenarios and Linux linking
 

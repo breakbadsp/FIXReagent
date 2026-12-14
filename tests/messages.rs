@@ -281,3 +281,22 @@ fn same_corrupt_frame_is_inconclusive_when_capture_is_incomplete() {
         Outcome::Inconclusive
     );
 }
+
+#[test]
+fn standard_dictionaries_pass_reference_and_length_pair_checks() {
+    for version in Version::ALL {
+        let profile = Profile::standard(version);
+        assert!(
+            profile.derive(|_| {}).is_ok(),
+            "{version:?} built-in dictionary failed integrity check"
+        );
+        assert_eq!(profile.dictionary().lengths.get(&95), Some(&96));
+    }
+    let fix42 = Profile::standard(Version::Fix42);
+    let fix43 = Profile::standard(Version::Fix43);
+    let fix44 = Profile::standard(Version::Fix44);
+    assert_eq!(fix42.field(22).unwrap().name, "IDSource");
+    assert_eq!(fix43.field(22).unwrap().name, "SecurityIDSource");
+    assert_eq!(fix44.field(22).unwrap().name, "SecurityIDSource");
+    assert_eq!(fix43.field(447).unwrap().name, "PartyIDSource");
+}

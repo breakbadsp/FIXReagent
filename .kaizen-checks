@@ -1,0 +1,4 @@
+# name	globs	command
+@all	.kaizen-checks Cargo.toml Cargo.lock
+@skip	*.md docs/* .agents/*
+rust	src/* tests/* cli/* adapters/* ffi/* tools/*	cargo fmt --all --check && cargo clippy --workspace --all-targets --locked -- -D warnings && cargo test --workspace --locked && ./tools/check-abi.sh
