@@ -43,7 +43,8 @@ impl Profile {
         let mut dictionary = self.dictionary().clone();
         edit(&mut dictionary);
         dictionary.check()?;
-        Ok(Self::new(self.version, dictionary, true))
+        Self::new(self.version, dictionary, true)
+            .with_custom_tags(&self.custom_tags.iter().copied().collect::<Vec<_>>())
     }
 }
 
