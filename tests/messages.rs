@@ -300,3 +300,138 @@ fn standard_dictionaries_pass_reference_and_length_pair_checks() {
     assert_eq!(fix44.field(22).unwrap().name, "SecurityIDSource");
     assert_eq!(fix43.field(447).unwrap().name, "PartyIDSource");
 }
+
+#[test]
+fn agreed_tags_do_not_break_parties_or_change_standard_validation() {
+    for version in [Version::Fix43, Version::Fix44] {
+        let standard = Profile::standard(version);
+        let bytes = frame(
+            version.begin_string(),
+            "35=D|49=B|56=S|34=1|52=20261213-10:00:00|11=X|21=1|55=ABC|54=1|60=20261213-10:00:00|38=2|40=1|9002=x|453=2|448=A|9001=a|447=D|452=3|448=B|9001=b|447=D|452=1|",
+        );
+        let strict = standard.validate(Input::wire(&bytes));
+        assert!(
+            strict
+                .findings
+                .iter()
+                .any(|f| f.rule == "field.unknown" && f.tag == Some(9001))
+        );
+        let agreed = standard.with_custom_tags(&[9001, 9002]).unwrap();
+        let result = agreed.validate(Input::wire(&bytes));
+        assert_eq!(result.outcome(), Outcome::Pass, "{:?}", result.findings);
+        for tag in [447, 9001] {
+            let paths: Vec<_> = result
+                .fields
+                .iter()
+                .filter(|f| f.tag == tag)
+                .map(|f| f.path.clone())
+                .collect();
+            assert_eq!(
+                paths,
+                [
+                    vec![Entry {
+                        group: 453,
+                        index: 1
+                    }],
+                    vec![Entry {
+                        group: 453,
+                        index: 2
+                    }]
+                ]
+            );
+        }
+        assert_ne!(standard.digest(), agreed.digest());
+    }
+}
+
+#[test]
+fn party_source_in_execution_reports_respects_the_version_and_group_order() {
+    for version in [Version::Fix43, Version::Fix44] {
+        let strict = Profile::standard(version);
+        let agreed = strict.with_custom_tags(&[9001]).unwrap();
+        for (profile, body, expected) in [
+            (&strict, "453=1|448=P|447=D|452=3|", None),
+            (&agreed, "453=1|448=P|9001=X|447=D|452=3|", None),
+            (
+                &agreed,
+                "453=1|448=P|9001=X|447=Z|452=3|",
+                Some(("field.enum", 447)),
+            ),
+            (
+                &agreed,
+                "453=1|448=P|452=3|9001=X|447=D|",
+                Some(("group.order", 447)),
+            ),
+            (
+                &agreed,
+                "453=2|448=P|9001=X|447=D|452=3|",
+                Some(("group.count", 453)),
+            ),
+            (
+                &agreed,
+                "453=1|448=P|9001=|447=D|452=3|",
+                Some(("field.empty", 9001)),
+            ),
+            (
+                &agreed,
+                "453=1|448=P|9001=X|447=D|452=3|9002=Y|",
+                Some(("field.unknown", 9002)),
+            ),
+        ] {
+            let bytes = frame(
+                version.begin_string(),
+                &format!(
+                    "35=8|49=B|56=S|34=1|52=20261213-10:00:00|37=O|17=E|150=0|39=0|55=ABC|54=1|151=2|14=0|6=0|{body}"
+                ),
+            );
+            let result = profile.validate(Input::wire(&bytes));
+            assert_eq!(
+                result
+                    .findings
+                    .iter()
+                    .map(|f| (f.rule.as_str(), f.tag.unwrap()))
+                    .collect::<Vec<_>>(),
+                expected.into_iter().collect::<Vec<_>>(),
+                "{version:?} {body}"
+            );
+        }
+    }
+}
+
+#[test]
+fn custom_tags_are_explicit_and_part_of_the_replay_profile() {
+    let base = Profile::standard(Version::Fix42);
+    for tag in [0, 35, 447, 453] {
+        assert!(base.with_custom_tags(&[tag]).is_err());
+    }
+    let profile = base.with_custom_tags(&[9002, 9001, 9001]).unwrap();
+    assert_eq!(
+        profile.digest(),
+        base.with_custom_tags(&[9001, 9002]).unwrap().digest()
+    );
+    assert_eq!(
+        base.digest(),
+        profile.with_custom_tags(&[]).unwrap().digest()
+    );
+    let derived = profile.derive(|_| {}).unwrap();
+    let mut bytes = frame(
+        "FIX.4.2",
+        "35=0|49=B|56=S|34=1|52=20261213-10:00:00|9001=x|",
+    );
+    assert_eq!(
+        derived.validate(Input::wire(&bytes)).outcome(),
+        Outcome::Pass
+    );
+    let index = bytes.len() - 9;
+    bytes[index] = b'y';
+    assert!(
+        derived
+            .validate(Input::wire(&bytes))
+            .findings
+            .iter()
+            .any(|f| f.rule == "frame.checksum")
+    );
+    let log = Recording::new(&profile, Policy::default(), 0, vec![]);
+    assert!(log.replay(&base).is_err());
+    assert!(log.replay(&profile).is_ok());
+}

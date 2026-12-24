@@ -42,6 +42,12 @@ impl Profile {
         }
         let tag = field.tag;
         let Some(definition) = self.field(tag) else {
+            if self.custom_tags.contains(&tag) {
+                return field
+                    .value
+                    .is_empty()
+                    .then(|| field.error("field.empty", "nonempty value"));
+            }
             let known = Version::ALL
                 .iter()
                 .any(|v| Profile::standard(*v).field(tag).is_some());

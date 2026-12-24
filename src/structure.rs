@@ -80,7 +80,9 @@ impl Profile {
         while let Some(field) = result.fields.get_mut(*cursor) {
             let tag = field.tag;
             let position = slots.iter().position(|s| s.tag == tag);
-            if !path.is_empty() && (position.is_none() || (position == Some(0) && !seen.is_empty()))
+            if !path.is_empty()
+                && ((position.is_none() && !self.custom_tags.contains(&tag))
+                    || (position == Some(0) && !seen.is_empty()))
             {
                 break;
             }
