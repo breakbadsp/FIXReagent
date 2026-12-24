@@ -77,15 +77,15 @@ impl Profile {
         let mut seen = BTreeSet::new();
         let mut last_position = 0;
         let mut section = 0;
-        while let Some(field) = result.fields.get_mut(*cursor) {
-            let tag = field.tag;
+        while let Some(tag) = result.fields.get(*cursor).map(|f| f.tag) {
             let position = slots.iter().position(|s| s.tag == tag);
             if !path.is_empty()
-                && ((position.is_none() && !self.custom_tags.contains(&tag))
+                && ((position.is_none() && !self.continues(result, *cursor, slots))
                     || (position == Some(0) && !seen.is_empty()))
             {
                 break;
             }
+            let field = &mut result.fields[*cursor];
             *cursor += 1;
             field.path = path.to_vec();
             if !seen.insert(tag) && (known || position.is_some()) {
@@ -124,6 +124,16 @@ impl Profile {
             }
         }
         seen
+    }
+
+    // Agreed tags have no defined place. They stay in a group entry only when a
+    // member of that group follows; otherwise they belong to the enclosing scope.
+    fn continues(&self, result: &Analysis<'_>, cursor: usize, slots: &[Slot<'_>]) -> bool {
+        self.custom_tags.contains(&result.fields[cursor].tag)
+            && result.fields[cursor..]
+                .iter()
+                .find(|f| !self.custom_tags.contains(&f.tag))
+                .is_some_and(|f| slots.iter().any(|s| s.tag == f.tag))
     }
 
     fn group(

@@ -104,6 +104,7 @@ impl Profile {
 
     /// Replace the agreed extension tags for both directions. These opaque fields
     /// may occur within a group, but cannot replace standard or venue fields.
+    /// One that follows the last member of a group belongs to the enclosing scope.
     pub fn with_custom_tags(&self, tags: &[u32]) -> Result<Self, String> {
         let mut profile = self.clone();
         profile.custom_tags = tags.iter().copied().collect();

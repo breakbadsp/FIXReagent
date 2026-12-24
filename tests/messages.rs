@@ -435,3 +435,60 @@ fn custom_tags_are_explicit_and_part_of_the_replay_profile() {
     assert!(log.replay(&base).is_err());
     assert!(log.replay(&profile).is_ok());
 }
+
+#[test]
+fn standard_digests_still_match_recordings_saved_before_custom_tags() {
+    let expected = [
+        "70ecde835309809c98fe8f342227209363b2096b4118b812043261796abe88cc",
+        "b3f5d7a95be43e35c57167336d3d4e4494ed3c70e0611d9d547f2d4f3f7521cf",
+        "4ad6495a7e08b8461ae36a9ace1875cec553f8369176eea67bf99835022ec296",
+    ];
+    assert_eq!(
+        Version::ALL.map(|v| Profile::standard(v).digest().to_owned()),
+        expected
+    );
+}
+
+#[test]
+fn agreed_tag_after_a_group_belongs_to_the_scope_that_continues() {
+    let profile = Profile::standard(Version::Fix44)
+        .with_custom_tags(&[9001, 9002])
+        .unwrap();
+    let head =
+        "35=D|49=B|56=S|34=1|52=20261213-10:00:00|11=X|55=ABC|54=1|60=20261213-10:00:00|38=2|40=1|";
+    let paths = |body: &str, tag| {
+        let bytes = frame("FIX.4.4", &format!("{head}{body}"));
+        let result = profile.validate(Input::wire(&bytes));
+        assert_eq!(result.outcome(), Outcome::Pass, "{:?}", result.findings);
+        result
+            .fields
+            .iter()
+            .filter(|f| f.tag == tag)
+            .map(|f| f.path.iter().map(|e| (e.group, e.index)).collect())
+            .collect::<Vec<Vec<_>>>()
+    };
+    // The last entry ends, so the tag is in the body, also when it occurs in the entry.
+    for tail in ["", "58=note|"] {
+        let body = format!("453=1|448=A|9001=x|447=D|452=1|9002=y|9001=z|{tail}");
+        assert_eq!(paths(&body, 9001), [vec![(453, 1)], vec![]]);
+        assert_eq!(paths(&body, 9002), [vec![]]);
+        let bytes = frame("FIX.4.4", &format!("{head}{body}"));
+        assert_eq!(
+            profile.validate(Input::wire(&bytes)).value(9002),
+            Some(&b"y"[..])
+        );
+    }
+    // Another entry follows, so the tag stays in the first one.
+    assert_eq!(
+        paths("453=2|448=A|447=D|452=1|9001=x|448=B|447=D|452=3|", 9001),
+        [vec![(453, 1)]]
+    );
+    // A nested group ends, and the next outer entry follows.
+    assert_eq!(
+        paths(
+            "453=2|448=A|447=D|452=1|802=1|523=S|803=1|9001=x|448=B|447=D|452=3|",
+            9001
+        ),
+        [vec![(453, 1)]]
+    );
+}
